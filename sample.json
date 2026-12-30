@@ -1,0 +1,34 @@
+[
+ {
+  "id": "1",
+  "front": "Capital of France?",
+  "back": "Paris",
+  "tags": [
+   "geo"
+  ]
+ },
+ {
+  "id": "2",
+  "front": "2 + 2?",
+  "back": "4",
+  "tags": [
+   "maths"
+  ]
+ },
+ {
+  "id": "3",
+  "front": "Symbol for water?",
+  "back": "H2O",
+  "tags": [
+   "science"
+  ]
+ },
+ {
+  "id": "4",
+  "front": "Largest planet?",
+  "back": "Jupiter",
+  "tags": [
+   "space"
+  ]
+ }
+]
