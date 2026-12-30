@@ -1,0 +1,959 @@
+[
+ {
+  "id": "hlcs8u",
+  "front": "What are the four clauses of syllabus Chapter 5 (Stratification and Mobility)?",
+  "back": "(a) Concepts: equality, inequality, hierarchy, exclusion, poverty, deprivation; (b) structural-functionalist, Marxist and Weberian theories; (c) dimensions: class, status groups, gender, ethnicity and race; (d) social mobility.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "14y66ab",
+  "front": "What is social stratification?",
+  "back": "The structured, persistent ranking of groups with unequal access to resources, power and prestige.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "17qq2ju",
+  "front": "Distinguish social differentiation from stratification.",
+  "back": "Differentiation separates people by roles or traits; stratification ranks them unequally.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "ygyje4",
+  "front": "Name three forms of equality.",
+  "back": "Equality of status or rights, of opportunity and of outcome.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "wia9ri",
+  "front": "What did Tawney argue about equality of opportunity?",
+  "back": "Without real equality of conditions, open competition is largely illusory.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "10c3oge",
+  "front": "What is social inequality?",
+  "back": "Socially produced differences in access to valued resources and life chances.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "fwgpso",
+  "front": "Rousseau's two kinds of inequality?",
+  "back": "Natural or physical, and moral or political.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "1j85ffv",
+  "front": "What is hierarchy?",
+  "back": "An ordering of positions or groups as higher and lower.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "6la376",
+  "front": "What is Dumont's view of hierarchy?",
+  "back": "In caste it is the ranking of the whole by the opposition of pure and impure, with status encompassing power (Homo Hierarchicus).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "12scg35",
+  "front": "Béteille's distinction between hierarchical and harmonic societies?",
+  "back": "Hierarchical societies accept inequality in norms and practice; harmonic ones affirm equality as an ideal.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "1ki4737",
+  "front": "What is social exclusion?",
+  "back": "Processes that bar individuals or groups from full participation in economic, social and political life.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "cqrntj",
+  "front": "Who is credited with popularising the term 'social exclusion'?",
+  "back": "René Lenoir in France (1974).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "batluq",
+  "front": "How does Amartya Sen link exclusion and poverty?",
+  "back": "Exclusion can be a cause or part of capability deprivation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "1tq1d62",
+  "front": "Distinguish absolute from relative poverty.",
+  "back": "Lack of basic subsistence needs vs lack of what is customary in one's society.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "1s8ccgs",
+  "front": "Which scholar is associated with relative poverty and deprivation?",
+  "back": "Peter Townsend (Poverty in the United Kingdom, 1979).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "dusxzm",
+  "front": "What is Sen's capability approach to poverty?",
+  "back": "Poverty is deprivation of the freedom to achieve valued ways of being and doing, not just low income.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "eu8pc4",
+  "front": "What is the culture of poverty (Oscar Lewis)?",
+  "back": "Adaptive values and habits among the poor that pass across generations and can hinder escape.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "a8ndyk",
+  "front": "Main criticism of the culture of poverty thesis?",
+  "back": "It can blame the poor and neglect structural causes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "n5cla7",
+  "front": "What is Herbert Gans's argument on the functions of poverty?",
+  "back": "Poverty persists partly because it benefits the non-poor, e.g. by supplying cheap labour.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "vgpyq5",
+  "front": "What is relative deprivation?",
+  "back": "A felt disadvantage in comparison with a reference group.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "35twd",
+  "front": "What is multidimensional poverty?",
+  "back": "Simultaneous deprivations in areas such as health, education and living standards.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "concepts"
+  ]
+ },
+ {
+  "id": "et90q9",
+  "front": "State the Davis-Moore thesis (1945).",
+  "back": "Stratification is a functional necessity that places and motivates qualified people in important positions through unequal rewards.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "zjpg97",
+  "front": "Which two factors determine a position's rank for Davis and Moore?",
+  "back": "Functional importance and scarcity of qualified personnel.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "18osxy7",
+  "front": "What is Melvin Tumin's critique of Davis-Moore?",
+  "back": "Importance is hard to measure, talent pools are restricted, and inequality itself blocks discovery of talent (1953).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1rzcgzn",
+  "front": "Parsons' view of stratification?",
+  "back": "Ranking reflects shared values about which qualities and performances deserve esteem.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "vogxmk",
+  "front": "How can stratification be dysfunctional?",
+  "back": "It wastes talent, breeds resentment and weakens integration.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1k525q7",
+  "front": "What is the basis of stratification for Marx?",
+  "back": "Ownership or non-ownership of the means of production.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "j251j7",
+  "front": "Marx's two main classes in capitalism?",
+  "back": "Bourgeoisie and proletariat.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "xvc2qz",
+  "front": "What is Erik Olin Wright's idea of contradictory class locations?",
+  "back": "Positions such as managers share features of both capital and labour.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "ondl2q",
+  "front": "What is Braverman's deskilling thesis?",
+  "back": "Capitalist management fragments work and reduces workers' skill and control (1974).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1vryx9k",
+  "front": "Distinguish embourgeoisement from proletarianisation.",
+  "back": "Workers becoming middle class vs middle-class work becoming like working-class work.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "up3y65",
+  "front": "What did Goldthorpe and Lockwood find in the affluent worker study?",
+  "back": "Higher pay had not made manual workers middle class; their work attitudes and social lives remained distinct.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "24k1f5",
+  "front": "Main criticisms of Marxist stratification theory?",
+  "back": "Economic reductionism, neglect of status, gender and ethnicity, and failed polarisation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "wovp83",
+  "front": "Weber's three dimensions of stratification?",
+  "back": "Class, status and party.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1bqoo4d",
+  "front": "How does Weber define class?",
+  "back": "People sharing similar life chances determined by their market situation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1fbmwg5",
+  "front": "Weber's four main social classes?",
+  "back": "Manual working class, petty bourgeoisie, propertyless intelligentsia and specialists, and those privileged through property and education.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1lthpq",
+  "front": "What is a status group?",
+  "back": "A group sharing social honour, expressed through a style of life.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1odoyh2",
+  "front": "What is social closure (Weber, developed by Parkin)?",
+  "back": "Groups monopolise resources by restricting others' access.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1fx47h3",
+  "front": "Parkin's two closure strategies?",
+  "back": "Exclusion (downward) and usurpation (upward).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "zq2wat",
+  "front": "What is a party in Weber's sense?",
+  "back": "An organised group seeking power to influence collective action.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1rjxfjb",
+  "front": "What did Lockwood mean by market, work and status situation?",
+  "back": "Three criteria he used to locate clerical workers in the class structure.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1cyumky",
+  "front": "What is Frank Parkin's view of the reward system?",
+  "back": "Occupational order is the backbone of the class structure.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "theories"
+  ]
+ },
+ {
+  "id": "1euexu9",
+  "front": "What is Goldthorpe's basis of class classification?",
+  "back": "Employment relations: market and work situation, especially service versus labour contracts.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1do2h6a",
+  "front": "What is Bourdieu's contribution to class analysis?",
+  "back": "Economic, cultural and social capital, with habitus reproducing class advantage.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "rw6yr8",
+  "front": "What is Warner's approach to class?",
+  "back": "Ranking by reputation in local communities, yielding upper, middle and lower classes each split in two.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "xgg38k",
+  "front": "What is Veblen's conspicuous consumption?",
+  "back": "Display of expensive goods and leisure to claim status.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1nqz1wb",
+  "front": "What is Standing's precariat?",
+  "back": "A group living with insecure work, income and identity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "19rfa7r",
+  "front": "What is the 'death of class' argument?",
+  "back": "Pakulski and Waters held that class is losing its power to shape identity and politics.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1azx6vl",
+  "front": "How does Béteille's Tanjore study relate to class, status and power?",
+  "back": "In Sripuram these once overlapped with caste but were becoming increasingly differentiated.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1a1o1w3",
+  "front": "Distinguish sex from gender.",
+  "back": "Sex refers to biological differences; gender to socially constructed roles and expectations.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "16wivwd",
+  "front": "What is patriarchy (Walby)?",
+  "back": "A system of social structures and practices in which men dominate, oppress and exploit women.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "15xxb4d",
+  "front": "Walby's six structures of patriarchy?",
+  "back": "Household production, paid work, the state, male violence, sexuality and cultural institutions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1gf7g11",
+  "front": "Liberal, Marxist and radical feminist explanations?",
+  "back": "Unequal rights and socialisation; capitalism and private property; patriarchy itself.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1ez2f7c",
+  "front": "What did Engels argue in Origin of the Family?",
+  "back": "Private property led to the overthrow of mother right and women's subordination.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1cyfev0",
+  "front": "Firestone's explanation of women's subordination?",
+  "back": "Biological reproduction is its root (The Dialectic of Sex, 1970).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "apuowm",
+  "front": "What is the glass ceiling?",
+  "back": "Invisible barriers to women's advancement to senior positions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "14gyrbm",
+  "front": "What is the double burden?",
+  "back": "Combining paid work with most unpaid domestic and care work.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "ypdehm",
+  "front": "What is intersectionality (Crenshaw)?",
+  "back": "Overlapping systems such as race, gender and class jointly shape disadvantage.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "404s5f",
+  "front": "What is Sylvia Walby's distinction between private and public patriarchy?",
+  "back": "Household-based exclusion of women vs their segregation and subordination in public arenas.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1e9b8mw",
+  "front": "Distinguish race from ethnicity.",
+  "back": "Race is a social classification based on supposed physical traits; ethnicity rests on shared culture, ancestry or identity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "b33nvr",
+  "front": "Is race a valid biological division of humans?",
+  "back": "It does not divide humans into discrete biological types; it is socially constructed with real effects.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "zjd33o",
+  "front": "Primordialism vs instrumentalism?",
+  "back": "Ethnic ties as deep given attachments vs identities mobilised for political or economic interests.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1jlxwza",
+  "front": "What did Barth argue about ethnic groups?",
+  "back": "Boundaries maintained through interaction matter more than the cultural content within them (1969).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "9wjdwn",
+  "front": "What is Cox's Marxist view of race?",
+  "back": "Racism developed with capitalism to justify exploiting labour (Caste, Class and Race, 1948).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1kgazbn",
+  "front": "What is internal colonialism?",
+  "back": "A dominant region or group exploits minorities within the same state.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "7mgi3o",
+  "front": "What is William J. Wilson's argument?",
+  "back": "Class position had become more important than race in shaping Black Americans' life chances (1978).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "10sm63t",
+  "front": "What is Bonacich's split labour market theory?",
+  "back": "Ethnic antagonism arises when groups of workers command different prices for similar labour.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "dimensions"
+  ]
+ },
+ {
+  "id": "1a4ejnm",
+  "front": "What is social mobility?",
+  "back": "Movement of individuals or groups between positions in the stratification system.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "19apim7",
+  "front": "Who wrote the pioneering work Social Mobility (1927)?",
+  "back": "Pitirim Sorokin.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "1w0c7wb",
+  "front": "Open vs closed systems?",
+  "back": "Open systems allow movement through achievement; closed systems fix position by ascription.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "trsv20",
+  "front": "Horizontal vs vertical mobility?",
+  "back": "Change of position at the same level vs movement up or down.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "165mo4a",
+  "front": "Intergenerational vs intragenerational mobility?",
+  "back": "Change between parents and children vs change within one person's lifetime.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "1tenm3i",
+  "front": "Structural vs exchange mobility?",
+  "back": "Movement due to changes in the occupational structure vs movement where some rise as others fall.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "ar2l0f",
+  "front": "Sponsored vs contest mobility (Ralph Turner)?",
+  "back": "Elites select recruits early vs open competition for elite status.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "1iw9u7e",
+  "front": "What are the main sources of mobility?",
+  "back": "Education, occupation change, industrialisation, urbanisation, migration, politics, state policy and marriage.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "hqeb3l",
+  "front": "What is the Lipset-Zetterberg thesis?",
+  "back": "Observed mobility rates are broadly similar across industrial societies (1959).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "vxmyb1",
+  "front": "What did Glass's study find in Britain?",
+  "back": "Considerable short-range mobility but marked self-recruitment at the top (1954).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "v8g8q5",
+  "front": "What did the Oxford Mobility Study show?",
+  "back": "Goldthorpe found more absolute mobility from occupational change, but little change in relative chances.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "x36rwc",
+  "front": "What did Blau and Duncan conclude?",
+  "back": "Education is a key route to occupational attainment, alongside family background (1967).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "1oluw5j",
+  "front": "Group mobility in India: examples?",
+  "back": "Sanskritisation and political mobilisation of castes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "x2equr",
+  "front": "What is Srinivas's view of sanskritisation and mobility?",
+  "back": "It brings positional change within caste hierarchy, not structural change of the system.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "8yswn",
+  "front": "Why is caste not completely closed?",
+  "back": "Sanskritisation, occupational change, land, education and politics have allowed movement.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "mobility"
+  ]
+ },
+ {
+  "id": "1sqtg7h",
+  "front": "Outline: functionalist vs Marxist theory of stratification.",
+  "back": "Function vs exploitation; consensus vs conflict; Davis-Moore, Tumin, Marx; Weber as a corrective.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1fuyp5",
+  "front": "Outline: Weber's theory as an improvement on Marx.",
+  "back": "Class, status, party; market situation; closure; examples; limits.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "z66ouw",
+  "front": "Outline: Is poverty only an economic phenomenon?",
+  "back": "Absolute, relative, capability, exclusion, caste and gender, policy implications.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "qyyuw0",
+  "front": "Outline: Has mobility made India an open society?",
+  "back": "Sources of mobility; structural change; persistent caste and gender barriers; balanced verdict.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "rr3ia",
+  "front": "Indian example of social exclusion.",
+  "back": "Untouchability practices denying Dalits access to water, temples or housing.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch5",
+   "answer-writing"
+  ]
+ }
+]
