@@ -110,6 +110,7 @@ async function upload(file) {
   const name = file.name.replace(/\.(csv|tsv|txt)$/i, '');
   const slug = name.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'deck';
   const path = `${slug === 'decks' ? 'decks-cards' : slug}.json`;
+  if (TABLES[slug]) return saveTable(slug, await file.text());
   const cards = toCards(await file.text());
   if (!cards.length) throw new Error('No cards found. Each row needs a front and a back.');
   const index = await read('decks.json') || [];
@@ -157,12 +158,13 @@ async function stats() {
   }));
 
   const index = await read('decks.json') || [];
-  const weak = [];
+  const weak = [], tags = {};
   const perDeck = await Promise.all(index.map(async d => {
     const cards = await read(d.file) || [];
     const state = all[d.file] || {};
     const seen = cards.filter(c => state[c.id]);
     seen.forEach(c => { if (state[c.id].ease < 2.5) weak.push({ front: c.front, ease: state[c.id].ease }); });
+    seen.forEach(c => c.tags.forEach(t => { const x = tags[t] ||= { ease: 0, n: 0 }; x.ease += state[c.id].ease; x.n++; }));
     const mastered = seen.filter(c => state[c.id].days >= 21).length;
     return h('li', { textContent: `${d.name}: ${seen.length} of ${cards.length} studied, ${mastered} mastered` });
   }));
@@ -182,6 +184,10 @@ async function stats() {
     h('h2', { textContent: 'Cards to work on' }),
     weak.length ? h('ul', {}, ...weak.slice(0, 5).map(w => h('li', { textContent: w.front })))
       : h('p', { textContent: 'No weak cards yet.' }),
+    h('h2', { textContent: 'Topics, weakest first' }),
+    h('ul', {}, ...Object.entries(tags).sort((a, b) => a[1].ease / a[1].n - b[1].ease / b[1].n)
+      .map(([t, x]) => h('li', { textContent: `${t}: ${x.n} studied` }))),
+    para(`Timed answers: ${all._answers?.length || 0}. Blurt sessions: ${all._blurt?.length || 0}.`),
     h('label', {}, 'Exam date', exam));
 }
 
@@ -300,6 +306,7 @@ function open_(name) {
   screens[name]();
 }
 for (const key in screens) $(`nav-${key}`).onclick = () => open_(key);
-open_('decks');
+
+
 
 
