@@ -1,5 +1,4 @@
 [
- 
  {
   "name": "Sociology P1 Chapter 1",
   "file": "sociology-p1-ch1-cards.json",
@@ -54,5 +53,10 @@
   "name": "Sociology P2 Chapter 1",
   "file": "sociology-p2-ch1-cards.json",
   "count": 54
+ },
+ {
+  "name": "UPSC_Sociology_Paper_II_Chapter_2_Anki_Template",
+  "file": "upsc-sociology-paper-ii-chapter-2-anki-template.json",
+  "count": 104
  }
 ]
