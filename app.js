@@ -131,6 +131,7 @@ async function decks() {
     return h('div', { className: 'deck' },
       h('strong', { textContent: d.name }),
       h('div', { textContent: `${due.length} due of ${cards.length}` }),
+      h('progress', { max: cards.length || 1, value: cards.length - due.length, ariaLabel: 'Cards not due' }),
       h('div', { className: 'row' },
         btn('Study', () => study(d, due)),
         btn('Quiz', () => quiz(d, cards), 'quiet')));
@@ -145,8 +146,9 @@ function study(deck, queue) {
   const row = h('div', { className: 'row' });
   row.append(btn('Show answer', () => {
     face.append(h('hr'), card.back);
+    face.classList.add('flip');
     row.replaceChildren(...['Again', 'Hard', 'Good', 'Easy'].map((label, grade) =>
-      btn(label, () => { rate(deck.file, card.id, grade); queue.shift(); if (grade === 0) queue.push(card); study(deck, queue); })));
+      btn(label, () => { rate(deck.file, card.id, grade); queue.shift(); if (grade === 0) queue.push(card); study(deck, queue); }, label.toLowerCase())));
   }));
   show(h('p', { textContent: `${deck.name}: ${queue.length} left` }), face, row);
 }
@@ -178,6 +180,7 @@ function quiz(deck, cards) {
       if (done) return;
       done = true;
       if (o === card.back) score++;
+      buttons.forEach((b, i) => { if (options[i] === card.back) b.className = 'right'; else if (options[i] === o) b.className = 'wrong'; });
       say(o === card.back ? 'Correct.' : `Not quite. Answer: ${card.back}`);
       $('view').append(btn('Next question', () => { n++; next(); }));
     }, 'quiet'));
@@ -187,9 +190,9 @@ function quiz(deck, cards) {
 }
 
 function uploadScreen() {
-  const input = h('input', { type: 'file', accept: '.csv,.tsv,.txt' });
+  const input = h('input', { type: 'file', accept: '.csv' });
   input.onchange = () => run(async () => { await upload(input.files[0]); input.value = ''; });
-  show(h('p', { textContent: 'Choose a CSV with columns id, front, back, tags, or an Anki "Notes in Plain Text" export. The file name becomes the deck name.' }), input);
+  show(h('p', { textContent: 'Choose a CSV with columns id, front, back, tags. The file name becomes the deck name.' }), input);
 }
 
 function settings() {
@@ -216,7 +219,11 @@ function settings() {
     h('label', {}, 'Import progress', restore));
 }
 
-$('nav-decks').onclick = () => run(decks);
-$('nav-upload').onclick = uploadScreen;
-$('nav-settings').onclick = settings;
-run(decks);
+const screens = { decks: () => run(decks), upload: uploadScreen, settings };
+function open_(name) {
+  for (const key in screens) $(`nav-${key}`).toggleAttribute('aria-current', key === name);
+  screens[name]();
+}
+for (const key in screens) $(`nav-${key}`).onclick = () => open_(key);
+open_('decks');
+
