@@ -1,17 +1,35 @@
-:root{color-scheme:light;--desk:#dfe6e4;--card:#fff;--ink:#1d2b3a;--rule:#c5d8ee;--margin:#c8414b;--btn:#24558a;--on:#fff}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--desk:#151d24;--card:#212d37;--ink:#e6edf2;--rule:#354b63;--margin:#e0707a;--btn:#8dbbeb;--on:#10202f}}
+:root{color-scheme:light;--desk:#eef1fb;--card:#fff;--ink:#1c2250;--soft:#565d85;--rule:#d5dbf5;--margin:#e5486d;--btn:#4338ca;--on:#fff;--hi:#ffe066;--on-hi:#1c2250}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--desk:#12142b;--card:#1e2142;--ink:#eceeff;--soft:#a9aed6;--rule:#343a6b;--margin:#ff7b9a;--btn:#a5a0ff;--on:#14153a;--hi:#ffd83d}}
 *{box-sizing:border-box}
-body{margin:0 auto;max-width:36rem;padding:1rem;background:var(--desk);color:var(--ink);font:1.05rem/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
-h1{font-size:1.6rem;margin:0 0 .5rem}
-nav,.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
-button,.file{font:inherit;padding:.55rem .9rem;border:2px solid var(--btn);border-radius:6px;background:var(--btn);color:var(--on);cursor:pointer}
-nav button,button.quiet{background:none;color:var(--ink)}
-input{font:inherit;width:100%;padding:.5rem;margin:.2rem 0 .8rem;border:1px solid var(--rule);border-radius:6px;background:var(--card);color:var(--ink)}
-:focus-visible{outline:3px solid var(--margin);outline-offset:2px}
-.deck{padding:.8rem 0;border-bottom:2px solid var(--rule)}
-.card{min-height:14rem;padding:2rem 1rem 2rem 3rem;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:4px;
-  background:linear-gradient(90deg,transparent 2rem,var(--margin) 2rem,var(--margin) calc(2rem + 2px),transparent 0),
-  repeating-linear-gradient(transparent 0 1.9rem,var(--rule) 1.9rem 2rem),var(--card);line-height:2rem}
-.card hr{border:0;border-top:2px dashed var(--margin)}
+body{margin:0 auto;max-width:40rem;padding:1rem;background:radial-gradient(var(--rule) 1px,transparent 1px) 0 0/20px 20px,var(--desk);color:var(--ink);font:1.05rem/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1{font-size:2.3rem;line-height:1.1;margin:.5rem 0;background:linear-gradient(transparent 62%,var(--hi) 62% 92%,transparent 92%);display:inline-block;color:var(--ink)}
+@media (prefers-color-scheme:dark){h1{background:none;border-bottom:6px solid var(--hi)}}
+nav{display:flex;gap:.25rem;background:var(--card);padding:.35rem;border-radius:999px;border:1px solid var(--rule)}
+nav button{flex:1;background:none;border-color:transparent;color:var(--ink);border-radius:999px}
+nav button[aria-current]{background:var(--btn);color:var(--on)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0}
 .row button{flex:1}
-#msg{font-weight:700;min-height:1.5em;margin:0}
+button{font:inherit;font-weight:700;padding:.65rem 1rem;border:2px solid var(--btn);border-radius:12px;background:var(--btn);color:var(--on);cursor:pointer}
+button:active{transform:translateY(2px)}
+button.quiet{background:var(--card);color:var(--ink);border-color:var(--rule)}
+button.again{background:#ffd5de;border-color:#e5486d;color:#5c0c22}
+button.hard{background:#ffe5bd;border-color:#e08a00;color:#4d2e00}
+button.good{background:#cdf2d8;border-color:#1f9d55;color:#0c3d20}
+button.easy{background:#d3e6ff;border-color:#2f6fdb;color:#0c2a5c}
+button.right{background:#cdf2d8;border-color:#1f9d55;color:#0c3d20}
+button.wrong{background:#ffd5de;border-color:#e5486d;color:#5c0c22}
+label{display:block;font-weight:700}
+input{display:block;font:inherit;width:100%;padding:.7rem;margin:.3rem 0 1rem;border:2px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink)}
+input[type=file]{border-style:dashed;padding:1.5rem .8rem}
+:focus-visible{outline:3px solid var(--margin);outline-offset:2px}
+.deck{background:var(--card);padding:1.1rem 1.2rem .3rem;margin:0 0 1.4rem;border-radius:4px 4px 16px 16px;border-top:8px solid var(--hi);box-shadow:6px 6px 0 var(--rule)}
+.deck strong{font-size:1.35rem;text-transform:capitalize}
+.deck div{color:var(--soft)}
+progress{width:100%;height:.6rem;accent-color:var(--btn)}
+.card{min-height:16rem;padding:2rem 1rem 2rem 3rem;margin:.5rem 0;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;font-size:1.3rem;line-height:2rem;box-shadow:6px 6px 0 var(--rule);
+  background:linear-gradient(90deg,transparent 2rem,var(--margin) 2rem calc(2rem + 2px),transparent 0),repeating-linear-gradient(transparent 0 calc(2rem - 1px),var(--rule) 0 2rem),var(--card)}
+.card hr{border:0;border-top:2px dashed var(--margin)}
+.card.flip{animation:flip .35s ease-out}
+@keyframes flip{from{transform:rotateX(-35deg);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.card.flip{animation:none}}
+#msg{font-weight:700;min-height:1.5em;margin:.5rem 0}
