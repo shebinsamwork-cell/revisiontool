@@ -1,0 +1,1806 @@
+[
+ {
+  "id": "19w8qgc",
+  "front": "Which thinkers are in syllabus Chapter 4?",
+  "back": "Karl Marx, Emile Durkheim, Max Weber, Talcott Parsons, Robert K. Merton and George Herbert Mead.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "overview"
+  ]
+ },
+ {
+  "id": "1mb36c8",
+  "front": "List the syllabus themes for Marx.",
+  "back": "Historical materialism, mode of production, alienation and class struggle.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "overview"
+  ]
+ },
+ {
+  "id": "1iuylpj",
+  "front": "List the syllabus themes for Durkheim.",
+  "back": "Division of labour, social fact, suicide, and religion and society.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "overview"
+  ]
+ },
+ {
+  "id": "10k9x8p",
+  "front": "List the syllabus themes for Weber.",
+  "back": "Social action, ideal types, authority, bureaucracy, and the Protestant ethic and spirit of capitalism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "overview"
+  ]
+ },
+ {
+  "id": "a0jgrh",
+  "front": "List the syllabus themes for Parsons, Merton and Mead.",
+  "back": "Parsons: social system, pattern variables. Merton: latent and manifest functions, conformity and deviance, reference groups. Mead: self and identity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "overview"
+  ]
+ },
+ {
+  "id": "la98oo",
+  "front": "What is historical materialism?",
+  "back": "The theory that the production of material life conditions social, political and intellectual life and drives historical change.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "115glv8",
+  "front": "What three influences did Marx synthesise?",
+  "back": "German philosophy, British political economy and French socialism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1lz07zw",
+  "front": "How did Marx revise Hegel's dialectic?",
+  "back": "He made material conditions, not ideas, the basis of dialectical change.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "w6cez8",
+  "front": "What are forces of production?",
+  "back": "Means of production together with human labour power, skills and technology.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "12uxxxj",
+  "front": "What are relations of production?",
+  "back": "Social relations of ownership and control in production.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "mnuz4q",
+  "front": "What is a mode of production?",
+  "back": "The combination of forces and relations of production.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "7jy2um",
+  "front": "Explain base and superstructure.",
+  "back": "The economic base conditions law, politics, religion and ideas, which in turn help sustain the base.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "140q0l6",
+  "front": "Marx's historical sequence of modes of production?",
+  "back": "Primitive communism, ancient slavery, feudalism and capitalism, with socialism and communism to follow. He also wrote of an Asiatic mode.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "13o2jzh",
+  "front": "What drives revolutionary change in a mode of production?",
+  "back": "Contradiction between developing forces and constraining relations of production.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1xy3med",
+  "front": "What is surplus value?",
+  "back": "Value created by workers beyond the value of their wages, appropriated by the capitalist.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1kxve51",
+  "front": "What did Engels say about economic determinism?",
+  "back": "The economy is determining only in the last instance; other elements also act (letter to Bloch, 1890).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1x50rak",
+  "front": "Main criticisms of historical materialism?",
+  "back": "Economic determinism, unilinear history, and neglect of culture and non-class bases of power.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "lqs29c",
+  "front": "In which work did Marx develop alienation most fully?",
+  "back": "Economic and Philosophic Manuscripts of 1844.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "z2j05c",
+  "front": "Marx's four forms of alienation?",
+  "back": "From the product, the labour process, species-being and other human beings.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1kr3exe",
+  "front": "What is species-being?",
+  "back": "The human capacity for free, conscious and creative activity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1nl2r3t",
+  "front": "What is commodity fetishism?",
+  "back": "Social relations between people appear as relations between things.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1dsn3km",
+  "front": "How does Marx define class?",
+  "back": "By relationship to the means of production.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "pkqhpc",
+  "front": "Distinguish class-in-itself from class-for-itself.",
+  "back": "An objective category of people in a common position vs a class conscious of its interests and acting together.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "19wkkr4",
+  "front": "What is false consciousness?",
+  "back": "A distorted awareness that hides exploitation and class interests. The phrase comes from Engels.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1ri4821",
+  "front": "What is polarisation in Marx's theory?",
+  "back": "Society increasingly splits into bourgeoisie and proletariat as middle strata sink.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "nqvxse",
+  "front": "What is pauperisation?",
+  "back": "The growing relative or absolute misery of the proletariat.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "96nv1i",
+  "front": "What is Dahrendorf's critique of Marx?",
+  "back": "Conflict arises from authority relations; ownership and control have separated and class conflict is institutionalised.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "fwus62",
+  "front": "What did Melvin Seeman add to alienation studies?",
+  "back": "Five dimensions: powerlessness, meaninglessness, normlessness, isolation and self-estrangement.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1ctqmo",
+  "front": "What did Blauner find about alienation?",
+  "back": "It varies with production technology (Alienation and Freedom, 1964).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "gtw2eu",
+  "front": "What question drives The Division of Labour in Society (1893)?",
+  "back": "How individuals can become more autonomous yet more dependent on society.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1xt6e9p",
+  "front": "What is mechanical solidarity?",
+  "back": "Cohesion based on likeness and a strong collective conscience.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1292zo7",
+  "front": "What is organic solidarity?",
+  "back": "Cohesion based on interdependence of specialised roles.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1e2orni",
+  "front": "What type of law marks each solidarity?",
+  "back": "Repressive law for mechanical; restitutive law for organic.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "kypm4b",
+  "front": "What causes the growth of the division of labour?",
+  "back": "Rising material and moral density, which intensifies the struggle for existence.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1gnqd0s",
+  "front": "What is collective conscience?",
+  "back": "The totality of beliefs and sentiments common to average members of a society.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "a9n3i2",
+  "front": "What are the abnormal forms of division of labour?",
+  "back": "Anomic, forced and poorly coordinated forms.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1tj8h3h",
+  "front": "Define social fact.",
+  "back": "A way of acting, fixed or not, able to exert external constraint on the individual.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "ruciow",
+  "front": "Give examples of social facts.",
+  "back": "Law, language, currency, religious beliefs and suicide rates.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "ldo8ez",
+  "front": "Normal vs pathological social facts?",
+  "back": "Normal facts are general to a social type; pathological ones depart from that generality.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1gckscd",
+  "front": "Why did Durkheim call crime normal?",
+  "back": "It occurs in all societies and, within limits, affirms norms and permits change.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1f1cbsh",
+  "front": "How does Durkheim define suicide?",
+  "back": "Death resulting from the victim's own positive or negative act, which the victim knew would produce this result.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "11d21nj",
+  "front": "Which two social variables explain suicide types?",
+  "back": "Integration and regulation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "l8xogo",
+  "front": "Egoistic vs altruistic suicide?",
+  "back": "Too little integration vs too much integration.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "w64r2a",
+  "front": "Anomic vs fatalistic suicide?",
+  "back": "Too little regulation vs too much regulation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "undlv2",
+  "front": "What did Durkheim find about Protestants and Catholics?",
+  "back": "Protestants had higher suicide rates, which he linked to weaker integration.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "4txt4l",
+  "front": "In which work is Durkheim's theory of religion?",
+  "back": "The Elementary Forms of Religious Life (1912).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "338y1l",
+  "front": "Define religion in Durkheim.",
+  "back": "A unified system of beliefs and practices relative to sacred things, uniting followers into a moral community called a Church.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "w97uai",
+  "front": "Distinguish sacred and profane.",
+  "back": "Things set apart and forbidden vs ordinary, everyday things.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1s5hktf",
+  "front": "Why did Durkheim study totemism among the Arunta?",
+  "back": "He took it to be the simplest form of religion, revealing its essentials.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1tza68s",
+  "front": "What does the totem symbolise?",
+  "back": "Both the sacred principle and the clan; in worshipping it, society worships itself.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "18i6tpw",
+  "front": "What is collective effervescence?",
+  "back": "Shared emotional intensity in ritual that renews social bonds.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "h73d4l",
+  "front": "Main criticisms of Durkheim on religion?",
+  "back": "Reliance on secondary ethnography, neglect of religious conflict and difficulty applying it to plural societies.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1en4967",
+  "front": "When is action 'social' for Weber?",
+  "back": "When its subjective meaning takes account of others' behaviour.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1q3eba0",
+  "front": "Weber's four types of social action?",
+  "back": "Instrumentally rational, value-rational, affectual and traditional.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "ikuh40",
+  "front": "Two forms of understanding in Weber?",
+  "back": "Direct observational understanding and explanatory understanding of motives.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1xdej60",
+  "front": "What is an ideal type?",
+  "back": "A mental construct accentuating selected features to serve as a yardstick for comparison.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1hc3hxg",
+  "front": "Is 'ideal' in ideal type a moral judgement?",
+  "back": "No. It refers to a pure conceptual form.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "zimd8c",
+  "front": "Distinguish power and domination in Weber.",
+  "back": "Power is carrying out one's will despite resistance; domination is the probability that a command will be obeyed.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1acdri9",
+  "front": "Weber's three types of legitimate authority?",
+  "back": "Traditional, charismatic and legal-rational.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "128zrt",
+  "front": "What is routinisation of charisma?",
+  "back": "Charismatic authority turning into traditional or legal-rational forms to survive succession.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "mrgspa",
+  "front": "How does Weber's stratification differ from Marx's?",
+  "back": "He treats class, status and party as distinct though related dimensions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "bohddq",
+  "front": "Key features of Weber's ideal-type bureaucracy?",
+  "back": "Hierarchy, written rules, specialised jurisdiction, impersonality, merit-based appointment, salaried careers and separation of office from owner.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1cmkx8d",
+  "front": "Why is bureaucracy efficient for Weber?",
+  "back": "It offers precision, speed, continuity and predictability.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "16nyu47",
+  "front": "What danger did Weber see in bureaucracy?",
+  "back": "An iron cage that constrains freedom and creativity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "19mw5h5",
+  "front": "What is Merton's bureaucratic dysfunction?",
+  "back": "Rigid rule-following displaces goals and produces trained incapacity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "10jj0uc",
+  "front": "What did Michels argue?",
+  "back": "Organisations tend toward the iron law of oligarchy.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1ki2cre",
+  "front": "What is Weber's thesis in The Protestant Ethic?",
+  "back": "Ascetic Protestantism had an elective affinity with the spirit of modern capitalism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "vms8hd",
+  "front": "What is the doctrine of predestination?",
+  "back": "God has already chosen who is saved; anxiety led believers to seek signs through disciplined work.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "eurxwn",
+  "front": "What is this-worldly asceticism?",
+  "back": "Disciplined, frugal and methodical conduct within worldly life.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "xw80t1",
+  "front": "What is a 'calling'?",
+  "back": "Worldly work understood as a religious duty.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "woxgtb",
+  "front": "Whom did Weber quote to illustrate the spirit of capitalism?",
+  "back": "Benjamin Franklin.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "68ulap",
+  "front": "What did Weber conclude from studying Indian and Chinese religions?",
+  "back": "Their religious ethics did not foster the same rational capitalism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1g6xecm",
+  "front": "Name critics of the Protestant ethic thesis.",
+  "back": "R.H. Tawney and H.M. Robertson argued that capitalism influenced religion or preceded the Reformation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "84g6oi",
+  "front": "What did Milton Singer argue about India?",
+  "back": "Hinduism did not block industrial entrepreneurship, as seen among Madras industrialists.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1wip3sj",
+  "front": "What is Parsons' The Structure of Social Action (1937) about?",
+  "back": "A voluntaristic theory of action synthesising Durkheim, Weber, Pareto and Marshall.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "17r5qrd",
+  "front": "What is the unit act?",
+  "back": "An actor pursuing ends with means, under conditions and guided by norms.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "6lmqcd",
+  "front": "What is a social system?",
+  "back": "Interacting actors whose relations are organised by shared expectations and symbols.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "6otdwf",
+  "front": "Parsons' four action systems?",
+  "back": "Cultural, social, personality and behavioural organism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "16jpsmt",
+  "front": "What is AGIL?",
+  "back": "Adaptation, Goal attainment, Integration and Latency (pattern maintenance).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "19xd9n3",
+  "front": "Which institutions serve AGIL functions?",
+  "back": "Economy, polity, law and community, and family and education respectively.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1la3a15",
+  "front": "What is the problem of order?",
+  "back": "How social life avoids Hobbesian conflict; Parsons answers with shared values.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "x76j5d",
+  "front": "What are the two main mechanisms of equilibrium?",
+  "back": "Socialisation and social control.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "cp6x21",
+  "front": "What are pattern variables?",
+  "back": "Paired choices that orient action in a situation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1fe0ci3",
+  "front": "List the five pattern variables.",
+  "back": "Affectivity/neutrality, self/collectivity orientation, particularism/universalism, ascription/achievement, diffuseness/specificity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1okreaa",
+  "front": "Which pattern variable poles typify traditional societies?",
+  "back": "Affectivity, collectivity, particularism, ascription and diffuseness.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1lyoc57",
+  "front": "What are Parsons' evolutionary processes?",
+  "back": "Differentiation, adaptive upgrading, inclusion and value generalisation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1mpn8x6",
+  "front": "Main criticisms of Parsons?",
+  "back": "Neglect of conflict and change, an oversocialised view of actors and abstract grand theory.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "925kkl",
+  "front": "Who criticised Parsons' grand theory?",
+  "back": "C. Wright Mills in The Sociological Imagination.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "127jvaq",
+  "front": "What three postulates of functionalism did Merton reject?",
+  "back": "Functional unity, universal functionalism and indispensability.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1vxfti5",
+  "front": "What are functional alternatives?",
+  "back": "Different structures that can fulfil the same function.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1izl7e3",
+  "front": "Define manifest and latent functions.",
+  "back": "Intended and recognised consequences vs unintended and unrecognised ones.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "18uswk2",
+  "front": "Merton's example of latent function?",
+  "back": "The Hopi rain dance reinforces group identity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "114xsuh",
+  "front": "What is a dysfunction?",
+  "back": "A consequence that reduces a system's adaptation or adjustment.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "16w9bb4",
+  "front": "What latent functions did Merton find in the political machine?",
+  "back": "It served groups neglected by formal structures, offering help, mobility and business access.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "665g15",
+  "front": "What is Merton's strain theory?",
+  "back": "Deviance arises from a gap between culturally valued goals and legitimate means.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "141s4gd",
+  "front": "Merton's five modes of adaptation?",
+  "back": "Conformity, innovation, ritualism, retreatism and rebellion.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1tn9ryq",
+  "front": "Innovation in Merton's typology?",
+  "back": "Accepting goals but using illegitimate means.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "vjuz03",
+  "front": "Ritualism and retreatism?",
+  "back": "Ritualism keeps the means and abandons goals; retreatism rejects both.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "qrp5w1",
+  "front": "Rebellion in Merton's typology?",
+  "back": "Rejecting existing goals and means and replacing them with new ones.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1izv40y",
+  "front": "Who coined 'reference group'?",
+  "back": "Herbert Hyman (1942).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "68z1dh",
+  "front": "What is a reference group?",
+  "back": "A group used as a standard for self-evaluation or for adopting values.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "vgpyq5",
+  "front": "What is relative deprivation?",
+  "back": "Feeling deprived by comparison with a reference group; drawn from Stouffer's The American Soldier.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "6v1ilh",
+  "front": "What is anticipatory socialisation?",
+  "back": "Adopting the values of a group one aspires to join.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "qyz119",
+  "front": "Positive vs negative reference group?",
+  "back": "One whose norms are adopted vs one whose norms are rejected.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1b1vrp",
+  "front": "Indian example of anticipatory socialisation?",
+  "back": "Sanskritisation, where a lower caste adopts practices of a higher one.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1eaqvx5",
+  "front": "Criticism of Merton's strain theory?",
+  "back": "It assumes common goals and explains group and non-utilitarian deviance poorly.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "17r1odd",
+  "front": "Which book presents Mead's ideas?",
+  "back": "Mind, Self and Society (1934), compiled posthumously from students' notes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1wxkzum",
+  "front": "Is the self present at birth, according to Mead?",
+  "back": "No. It emerges through social interaction.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "rvs93u",
+  "front": "What is a significant symbol?",
+  "back": "A gesture that evokes in its maker the same response as in others, mainly language.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "tla2cl",
+  "front": "What is role-taking?",
+  "back": "Imagining oneself in another's position to see one's conduct from outside.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1yow59k",
+  "front": "Mead's stages of self development?",
+  "back": "Play stage and game stage, often preceded in textbooks by an imitative preparatory stage.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "13eiydv",
+  "front": "Play stage vs game stage?",
+  "back": "Taking one role at a time vs grasping many interrelated roles at once.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1a2f51q",
+  "front": "What is the generalised other?",
+  "back": "The organised attitudes of the whole community.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1de0e80",
+  "front": "Distinguish 'I' and 'Me'.",
+  "back": "'I' is the spontaneous, creative response; 'Me' is the organised set of others' attitudes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1vt0uyw",
+  "front": "Significant others?",
+  "back": "Particular people whose views matter most in forming the self.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1jxn6c7",
+  "front": "Who coined 'symbolic interactionism'?",
+  "back": "Herbert Blumer (1937).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1uhmgyf",
+  "front": "Main criticisms of Mead?",
+  "back": "Neglect of power, structure, unconscious motives and emotion.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "mead"
+  ]
+ },
+ {
+  "id": "1nk9y6n",
+  "front": "Outline: Marx vs Weber on capitalism.",
+  "back": "Material vs multi-causal explanation; exploitation vs rationalisation; class vs class-status-party; complementarity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "184ou2y",
+  "front": "Outline: Durkheim vs Weber on religion.",
+  "back": "Integration and sacred vs meaning and economic conduct; method; examples; limits.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1lyd0hd",
+  "front": "Outline: Parsons vs Merton.",
+  "back": "Grand vs middle-range theory; postulates; dysfunction and change.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1lvbsim",
+  "front": "Outline: relevance of alienation today.",
+  "back": "Concept; gig work and algorithmic control; Seeman and Blauner; limits.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "w3cgy1",
+  "front": "What is ideology for Marx?",
+  "back": "Ideas that present the interests of the ruling class as general interests and mask contradictions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "2clj8z",
+  "front": "What do Marx and Engels say about ruling ideas (The German Ideology)?",
+  "back": "In every epoch the ideas of the ruling class are the ruling ideas.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "t0uf4q",
+  "front": "Why did Marx call religion the 'opium of the people'?",
+  "back": "It consoles the oppressed while diverting them from changing the conditions of their suffering.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "jyyg8v",
+  "front": "How does the Communist Manifesto view the modern state?",
+  "back": "As a committee managing the common affairs of the whole bourgeoisie.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "l68pwt",
+  "front": "Distinguish instrumentalist and structuralist Marxist views of the state.",
+  "back": "Miliband: the capitalist class controls it through shared personnel and ties. Poulantzas: its structural role preserves capitalism, with relative autonomy.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "1bha3tw",
+  "front": "What is Gramsci's hegemony?",
+  "back": "Rule through consent, organised in civil society, as well as through coercion.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "11993hf",
+  "front": "What are Althusser's two state apparatuses?",
+  "back": "Repressive (police, army, courts) and ideological (schools, religion, media, family).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "13h5nf6",
+  "front": "What is the dictatorship of the proletariat?",
+  "back": "A transitional period of working-class rule before classless society.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "jnwe09",
+  "front": "Distinguish the lower and higher phases of communism.",
+  "back": "Lower: distribution by contribution. Higher: from each by ability, to each by need.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "2nfjjx",
+  "front": "Why did revolution not occur in advanced capitalism, according to critics?",
+  "back": "Welfare measures, rising living standards, a growing middle class, institutionalised conflict and hegemony.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "marx"
+  ]
+ },
+ {
+  "id": "rsksnx",
+  "front": "How have anthropologists challenged Durkheim's law-solidarity link?",
+  "back": "Many simple societies rely heavily on restitution and reciprocity, not only repressive law.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "k2xfv4",
+  "front": "What does Malinowski's work suggest against mechanical solidarity?",
+  "back": "Reciprocal obligations, not just likeness and repression, sustain order in the Trobriands.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "rp5k41",
+  "front": "What is Durkheim's remedy for anomie in modern industry?",
+  "back": "Occupational corporations that link individuals with the state and regulate economic life.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "gbru1r",
+  "front": "What do critics say about Durkheim's view of conflict?",
+  "back": "He treats class conflict as abnormal and underplays power and inequality.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "11w4fiv",
+  "front": "What is the ecological fallacy risk in Suicide?",
+  "back": "Inferring individual behaviour from group-level rates.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "7mquxb",
+  "front": "What did Halbwachs add to the study of suicide?",
+  "back": "He linked religious differences to wider ways of life, especially urban and rural (1930).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "durkheim"
+  ]
+ },
+ {
+  "id": "1h1c5p0",
+  "front": "Distinguish formal and substantive rationality.",
+  "back": "Formal: calculability and procedural efficiency. Substantive: judgement by ultimate values.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1lf89h",
+  "front": "Criticisms of Weber's three types of authority?",
+  "back": "They are pure types that mix in reality and give little account of illegitimate or coercive rule.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1hwdvsr",
+  "front": "What did Blau show about bureaucracy?",
+  "back": "Informal practices and rule departures can raise efficiency.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "18ahu8v",
+  "front": "What did Gouldner identify in his study of a gypsum plant?",
+  "back": "Mock, representative and punishment-centred bureaucracy.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "16yz24o",
+  "front": "What did Burns and Stalker argue?",
+  "back": "Mechanistic organisations suit stable conditions; organic ones suit changing conditions (1961).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1trjvhl",
+  "front": "What is Ritzer's McDonaldisation?",
+  "back": "The spread of efficiency, calculability, predictability and control through technology.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "weber"
+  ]
+ },
+ {
+  "id": "1yubt1v",
+  "front": "What is Lockwood's critique of Parsons?",
+  "back": "He stresses norms and neglects the material substratum that generates conflict.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1ym7dne",
+  "front": "What did Gouldner argue in The Coming Crisis of Western Sociology?",
+  "back": "Parsonian functionalism had a conservative bias and was facing crisis (1970).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "t422c6",
+  "front": "What is neofunctionalism?",
+  "back": "A revision led by Jeffrey Alexander that brings conflict, contingency and culture into functionalism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1ym6np9",
+  "front": "How did Luhmann extend systems theory?",
+  "back": "Society consists of self-reproducing systems of communication.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "1ts3b",
+  "front": "What is the sick role?",
+  "back": "Parsons' model: exemption from normal duties and blame, with duties to seek recovery and competent help.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "erbu5a",
+  "front": "Contemporary use of pattern variables?",
+  "back": "Analysing tension between kin-based particularism and merit-based universalism, as in Indian recruitment.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "parsons"
+  ]
+ },
+ {
+  "id": "hrbffw",
+  "front": "What is a self-fulfilling prophecy?",
+  "back": "A false definition of a situation that evokes behaviour making it come true.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "jpma7n",
+  "front": "What is role-set?",
+  "back": "The array of role relationships attached to a single status.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1sqfoqt",
+  "front": "What did Cloward and Ohlin add to Merton?",
+  "back": "Access to illegitimate opportunities is also unequal.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1fziay0",
+  "front": "What is Albert Cohen's critique of strain theory?",
+  "back": "Delinquency is often collective and non-utilitarian, arising from status frustration.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "a980yr",
+  "front": "What is Messner and Rosenfeld's institutional anomie theory?",
+  "back": "Dominance of economic goals weakens other institutions' control, encouraging crime.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "fzikep",
+  "front": "Contemporary example of innovation?",
+  "back": "Online financial fraud to achieve socially valued wealth.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "10vadrh",
+  "front": "Contemporary example of reference groups?",
+  "back": "Social media influencers shaping aspiration and relative deprivation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "merton"
+  ]
+ },
+ {
+  "id": "1cwmj81",
+  "front": "Indian example of Marxist analysis.",
+  "back": "A.R. Desai's Social Background of Indian Nationalism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1si9586",
+  "front": "Indian example of Durkheim's sacred and ritual.",
+  "back": "Srinivas's study of religion and society among the Coorgs shows ritual reinforcing solidarity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "13kc8l7",
+  "front": "Current example of alienation.",
+  "back": "Gig workers whose tasks, pay and ratings are set by app algorithms.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1kk7052",
+  "front": "Current example of rationalisation.",
+  "back": "Digital welfare delivery using standardised identification and rules.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1ku3ojd",
+  "front": "Outline: Is Marx still relevant?",
+  "back": "Inequality, precarity and concentration of wealth; failed predictions; neo-Marxism; balanced verdict.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "19he1vu",
+  "front": "Outline: Is bureaucracy rational?",
+  "back": "Weber's model; Merton, Blau, Gouldner; Indian administration; reform.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "tbqyhz",
+  "front": "Outline: Durkheim's Suicide today.",
+  "back": "Integration and regulation; farmer and student distress as social problems; limits of official data; need for care in attribution.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1kclh4c",
+  "front": "Outline: Mead and identity in the digital age.",
+  "back": "Self, role-taking, generalised other; online audiences; limits on power and emotion.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch4",
+   "answer-writing"
+  ]
+ }
+]
