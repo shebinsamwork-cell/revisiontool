@@ -119,6 +119,72 @@ async function upload(file) {
   say(`Uploaded ${cards.length} cards. Other visitors see them in a minute or two.`);
 }
 
+// ---------- Analytics ----------
+// The daily log lives inside progress, so export and import include it.
+const dayKey = (ago = 0) => { const d = new Date(); d.setDate(d.getDate() - ago); return d.toLocaleDateString('en-CA'); };
+const today = all => (all._log ||= {})[dayKey()] ||= { reviews: 0, again: 0, right: 0, asked: 0 };
+
+function streak(log) {
+  let ago = log[dayKey()]?.reviews ? 0 : 1, n = 0;
+  while (log[dayKey(ago++)]?.reviews) n++;
+  return n;
+}
+
+function greeting() {
+  const hour = new Date().getHours();
+  const log = load('progress', {})._log || {};
+  const part = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+  const exam = load('exam', '');
+  const left = Math.ceil((new Date(`${exam}T00:00`) - Date.now()) / 864e5);
+  const parts = [`${part}, Shebin.`, `Streak: ${streak(log)} day(s).`];
+  if (exam && left >= 0) parts.push(`${left} day(s) to your exam.`);
+  return h('p', { textContent: parts.join(' ') });
+}
+
+async function stats() {
+  const all = load('progress', {}), log = all._log || {};
+  const days = Object.values(log);
+  const sum = key => days.reduce((n, d) => n + d[key], 0);
+  const percent = (a, b) => b ? `${Math.round(100 * a / b)}%` : 'none yet';
+  const tile = (label, value) => h('div', { className: 'tile' }, h('b', { textContent: value }), label);
+
+  const last = [...Array(14).keys()].reverse().map(ago => ({ date: dayKey(ago), n: log[dayKey(ago)]?.reviews || 0 }));
+  const max = Math.max(1, ...last.map(d => d.n));
+  const chart = h('div', { className: 'chart' }, ...last.map(d => {
+    const bar = h('i', { title: `${d.date}: ${d.n} reviews` });
+    bar.style.height = `${70 * d.n / max}%`;
+    return h('div', {}, h('small', { textContent: d.n || '' }), bar, h('small', { textContent: Number(d.date.slice(8)) }));
+  }));
+
+  const index = await read('decks.json') || [];
+  const weak = [];
+  const perDeck = await Promise.all(index.map(async d => {
+    const cards = await read(d.file) || [];
+    const state = all[d.file] || {};
+    const seen = cards.filter(c => state[c.id]);
+    seen.forEach(c => { if (state[c.id].ease < 2.5) weak.push({ front: c.front, ease: state[c.id].ease }); });
+    const mastered = seen.filter(c => state[c.id].days >= 21).length;
+    return h('li', { textContent: `${d.name}: ${seen.length} of ${cards.length} studied, ${mastered} mastered` });
+  }));
+  weak.sort((a, b) => a.ease - b.ease);
+
+  const exam = h('input', { type: 'date', value: load('exam', '') });
+  exam.onchange = () => { save('exam', exam.value); say('Exam date saved.'); };
+
+  show(
+    h('div', { className: 'tiles' },
+      tile('reviews today', log[dayKey()]?.reviews || 0),
+      tile('day streak', streak(log)),
+      tile('cards recalled', percent(sum('reviews') - sum('again'), sum('reviews'))),
+      tile('quiz score', percent(sum('right'), sum('asked')))),
+    h('h2', { textContent: 'Last 14 days' }), chart,
+    h('h2', { textContent: 'Your decks' }), h('ul', {}, ...perDeck),
+    h('h2', { textContent: 'Cards to work on' }),
+    weak.length ? h('ul', {}, ...weak.slice(0, 5).map(w => h('li', { textContent: w.front })))
+      : h('p', { textContent: 'No weak cards yet.' }),
+    h('label', {}, 'Exam date', exam));
+}
+
 // ---------- Screens ----------
 async function decks() {
   const index = await read('decks.json') || [];
@@ -136,7 +202,7 @@ async function decks() {
         btn('Study', () => study(d, due)),
         btn('Quiz', () => quiz(d, cards), 'quiet')));
   }));
-  show(...(rows.length ? rows : [h('p', { textContent: 'No decks yet. Add your token in Settings, then upload a CSV.' })]));
+  show(greeting(), ...(rows.length ? rows : [h('p', { textContent: 'No decks yet. Add your token in Settings, then upload a CSV.' })]));
 }
 
 function study(deck, queue) {
@@ -161,6 +227,9 @@ function rate(file, id, grade) {
   s.days = [0, Math.max(1, s.days * 1.2), Math.max(1, s.days * s.ease), Math.max(4, s.days * s.ease * 1.3)][grade];
   s.due = Date.now() + (s.days ? s.days * 864e5 : 6e5);
   all[file][id] = s;
+  const day = today(all);
+  day.reviews++;
+  if (grade === 0) day.again++;
   save('progress', all);
 }
 
@@ -173,7 +242,13 @@ function quiz(deck, cards) {
   let n = 0, score = 0;
   const next = () => {
     const card = questions[n];
-    if (!card) return show(h('p', { textContent: `You scored ${score} out of ${questions.length}.` }), btn('Try again', () => quiz(deck, cards)));
+    if (!card) {
+      const all = load('progress', {}), day = today(all);
+      day.right += score;
+      day.asked += questions.length;
+      save('progress', all);
+      return show(h('p', { textContent: `Shebin, you scored ${score} out of ${questions.length}.` }), btn('Try again', () => quiz(deck, cards)));
+    }
     const options = shuffle([card.back, ...shuffle(answers.filter(a => a !== card.back)).slice(0, 3)]);
     let done = false;
     const buttons = options.map(o => btn(o, () => {
@@ -219,11 +294,12 @@ function settings() {
     h('label', {}, 'Import progress', restore));
 }
 
-const screens = { decks: () => run(decks), upload: uploadScreen, settings };
+const screens = { decks: () => run(decks), stats: () => run(stats), upload: uploadScreen, settings };
 function open_(name) {
   for (const key in screens) $(`nav-${key}`).toggleAttribute('aria-current', key === name);
   screens[name]();
 }
 for (const key in screens) $(`nav-${key}`).onclick = () => open_(key);
 open_('decks');
+
 
