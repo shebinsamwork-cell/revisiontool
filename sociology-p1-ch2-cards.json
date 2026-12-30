@@ -1,0 +1,915 @@
+[
+ {
+  "id": "c8etb9",
+  "front": "What are the five clauses of syllabus Chapter 2 (Sociology as Science)?",
+  "back": "(a) Science, scientific method and critique; (b) major theoretical strands of research methodology; (c) positivism and its critique; (d) fact, value and objectivity; (e) non-positivist methodologies.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "cbvyho",
+  "front": "What is science?",
+  "back": "Systematic knowledge based on evidence, logical reasoning and public testing.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "1etirpz",
+  "front": "What is the scientific method?",
+  "back": "A systematic procedure: problem, review, hypothesis, design, data collection, analysis, conclusion and revision.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "wqsrlp",
+  "front": "Name the core features of scientific knowledge.",
+  "back": "Empirical, systematic, objective, verifiable or falsifiable, general, predictive and cumulative.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "h2gm4e",
+  "front": "Distinguish induction from deduction.",
+  "back": "Induction moves from observations to general theory; deduction derives testable hypotheses from theory.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "85grxr",
+  "front": "What does Wallace's 'wheel of science' show?",
+  "back": "Theory, hypotheses, observations and generalisations feed each other in a continuous cycle.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "1d9msc8",
+  "front": "What is the hypothetico-deductive method?",
+  "back": "Proposing a hypothesis, deducing its consequences and testing them against observation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "12j1io0",
+  "front": "What are Merton's four norms of science (CUDOS)?",
+  "back": "Communism (shared knowledge), universalism, disinterestedness and organised scepticism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "1vpo3v5",
+  "front": "What are the main arguments for sociology being a science?",
+  "back": "It uses empirical evidence, systematic methods, concepts, comparison and public criticism.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "1okmmrj",
+  "front": "What are the main arguments against?",
+  "back": "Limited experimentation and prediction, meaningful and reflexive subjects, value involvement and no single paradigm.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "science-and-scientific-method"
+  ]
+ },
+ {
+  "id": "btsrha",
+  "front": "What is Popper's criterion of science?",
+  "back": "Falsifiability: a scientific claim must be open to being proved wrong.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "6balre",
+  "front": "What problem of induction did Popper stress?",
+  "back": "No number of confirming cases can prove a universal statement; one counter-case can refute it.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "fbz2r5",
+  "front": "What is Kuhn's paradigm?",
+  "back": "A shared framework of theories, methods and exemplars that guides 'normal science' (1962).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "ny1w24",
+  "front": "How does science change according to Kuhn?",
+  "back": "Normal science, anomalies, crisis, revolution, then a new paradigm.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "1q5on6o",
+  "front": "Why is sociology often called pre-paradigmatic or multi-paradigmatic?",
+  "back": "No single framework commands consensus. Ritzer identifies social facts, social definition and social behaviour paradigms.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "fs8aty",
+  "front": "What is Feyerabend's position?",
+  "back": "Epistemological anarchism: no single method explains scientific progress (Against Method, 1975).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "1xxspyj",
+  "front": "What are Lakatos's research programmes?",
+  "back": "Clusters of theories with a protected hard core and an adjustable protective belt.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "5gkz2v",
+  "front": "How does the Frankfurt School criticise scientism?",
+  "back": "Instrumental reason turns science into a tool of domination and neglects human ends.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "s2fs6f",
+  "front": "What is the postmodern critique of science?",
+  "back": "Science has no privileged claim to universal truth; knowledge is tied to language and power.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "yz38az",
+  "front": "What is Foucault's idea of power/knowledge?",
+  "back": "Power and knowledge produce each other; expert knowledge defines and disciplines people.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-science"
+  ]
+ },
+ {
+  "id": "1l7fpt0",
+  "front": "Distinguish method from methodology.",
+  "back": "Methods are tools for collecting data; methodology is the logic and philosophy justifying their use.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "zdy53d",
+  "front": "What are ontology and epistemology?",
+  "back": "Ontology concerns what exists; epistemology concerns how we can know it.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "1ci0f4f",
+  "front": "Name the major strands of social research methodology.",
+  "back": "Positivist, interpretive, critical, feminist, realist and postmodern.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "16kw9p8",
+  "front": "Core aim of each: positivism, interpretivism, critical theory?",
+  "back": "Explanation; understanding of meaning; emancipation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "1ty6xst",
+  "front": "What is methodological holism?",
+  "back": "Explaining social life through social wholes and structures, as in Durkheim.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "n7uqrd",
+  "front": "What is methodological individualism?",
+  "back": "Explaining social phenomena through individual actions and their meanings, as in Weber.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "10q84ef",
+  "front": "Distinguish nomothetic from idiographic approaches.",
+  "back": "Nomothetic seeks general laws; idiographic describes unique cases.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "40moye",
+  "front": "Habermas's three knowledge-constitutive interests?",
+  "back": "Technical (empirical sciences), practical (interpretive sciences) and emancipatory (critical sciences).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "1kmhzql",
+  "front": "What is critical realism (Bhaskar)?",
+  "back": "Real structures and mechanisms exist, may not be directly observable, and must be inferred; knowledge of them is fallible.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "avzd6h",
+  "front": "What is Merton's middle-range theory?",
+  "back": "Theories between minor working hypotheses and grand systems, open to empirical testing.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "iaibwx",
+  "front": "What is triangulation?",
+  "back": "Using several methods, data sources, researchers or theories to check and enrich findings.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "theoretical-strands-of-methodology"
+  ]
+ },
+ {
+  "id": "11cckzd",
+  "front": "What are the basic assumptions of positivism?",
+  "back": "Unity of scientific method, observable facts, causal laws, value neutrality and prediction.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "1cjf8yz",
+  "front": "Comte's methods for sociology?",
+  "back": "Observation, experiment, comparison and the historical method.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "132rjzl",
+  "front": "Durkheim's first rule of sociological method?",
+  "back": "Consider social facts as things.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "q54j98",
+  "front": "What are the three characteristics of social facts?",
+  "back": "Externality, constraint, and generality independent of individual manifestations.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "16sxfey",
+  "front": "What is Durkheim's method of concomitant variations?",
+  "back": "Inferring causal links when two phenomena vary together systematically.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "1ier2lq",
+  "front": "What four types of suicide did Durkheim identify?",
+  "back": "Egoistic, altruistic, anomic and fatalistic.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "1hmj23o",
+  "front": "How is Suicide a model of positivist research?",
+  "back": "It uses official statistics and comparison to relate suicide rates to integration and regulation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "o4mvk",
+  "front": "What is logical positivism?",
+  "back": "The Vienna Circle view that meaningful non-analytic statements must be empirically verifiable.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "oylxg2",
+  "front": "What methods do positivists prefer?",
+  "back": "Surveys, statistics, experiments and comparative analysis.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "positivism"
+  ]
+ },
+ {
+  "id": "ku42t7",
+  "front": "Why do interpretivists reject natural-science methods?",
+  "back": "Humans attach meanings, interpret their situations and act on those interpretations.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "245gqp",
+  "front": "What did Dilthey distinguish?",
+  "back": "Natural sciences, which explain, from human sciences, which understand.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "104vdvj",
+  "front": "How did J.D. Douglas criticise Durkheim's suicide study?",
+  "back": "Official statistics reflect officials' interpretations, and suicide has varied social meanings (1967).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "1437ntq",
+  "front": "What is J.M. Atkinson's point on suicide statistics?",
+  "back": "Coroners use common-sense theories to classify deaths, so the figures are socially constructed.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "3wvete",
+  "front": "What did Peter Winch argue?",
+  "back": "Social action is rule-following and needs conceptual understanding, not causal laws (The Idea of a Social Science, 1958).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "1vfd0rp",
+  "front": "How does critical theory criticise positivism?",
+  "back": "It treats existing arrangements as natural facts and so supports the status quo.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "1fyegj8",
+  "front": "What is the feminist critique of positivism?",
+  "back": "Claimed neutrality often hides a male standpoint and objectifies those studied.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "487ycn",
+  "front": "What is reification as a criticism?",
+  "back": "Treating social products as if they were natural things independent of human action.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "avvzo1",
+  "front": "What is Giddens' double hermeneutic?",
+  "back": "Sociologists interpret an already interpreted world, and their concepts feed back into it.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "k1gpy4",
+  "front": "What is post-positivism?",
+  "back": "It keeps empirical testing but accepts that observation is theory-laden and knowledge is provisional.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "critique-of-positivism"
+  ]
+ },
+ {
+  "id": "ablgm9",
+  "front": "Distinguish fact from value.",
+  "back": "A fact is an empirically checkable statement about what is; a value is a judgement about what is desirable.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "1mkymwu",
+  "front": "What is objectivity?",
+  "back": "Studying phenomena so that conclusions rest on evidence rather than the researcher's preferences.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "159r3rc",
+  "front": "How did Durkheim seek objectivity?",
+  "back": "By discarding preconceptions and studying social facts as things.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "ashert",
+  "front": "What is Weber's value relevance?",
+  "back": "Values legitimately guide the choice of research problem.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "1orfbhx",
+  "front": "What is Weber's value neutrality?",
+  "back": "Once the topic is chosen, analysis and conclusions should not be distorted by the researcher's values.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "1nb5soy",
+  "front": "Can science tell us which values to hold, according to Weber?",
+  "back": "No. It can clarify means, consequences and consistency, but cannot settle ultimate ends.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "11xwzx9",
+  "front": "What is Gouldner's critique of value-free sociology?",
+  "back": "It is a myth that can let sociologists evade moral responsibility ('Anti-Minotaur', 1962).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "cr0q0z",
+  "front": "What did Howard Becker ask in 1967?",
+  "back": "'Whose side are we on?' He argued that research cannot be free of sympathies.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "19mmmim",
+  "front": "What is Myrdal's solution to bias?",
+  "back": "State value premises openly.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "ymirnl",
+  "front": "What is Mannheim's view on objectivity?",
+  "back": "Knowledge is socially located; a relatively unattached intelligentsia can synthesise perspectives.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "ekeog8",
+  "front": "What is Harding's strong objectivity?",
+  "back": "Starting inquiry from marginalised lives and examining the researcher's own assumptions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "xxhmwx",
+  "front": "What are Haraway's situated knowledges?",
+  "back": "All knowledge comes from a particular position, and acknowledging it improves accountability.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "7gb5xx",
+  "front": "What is reflexivity in research?",
+  "back": "Critically examining how the researcher's position and actions shape findings.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "15wda4w",
+  "front": "What are sources of bias in research?",
+  "back": "Problem selection, sampling, question wording, researcher identity, funding and interpretation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "fact-value-and-objectivity"
+  ]
+ },
+ {
+  "id": "1r7zj9s",
+  "front": "What is Verstehen?",
+  "back": "Weber's interpretive understanding of the subjective meanings behind social action.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "1q3eba0",
+  "front": "Weber's four types of social action?",
+  "back": "Instrumentally rational, value-rational, affectual and traditional.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "1xdej60",
+  "front": "What is an ideal type?",
+  "back": "A one-sided analytical construct that accentuates features to compare with reality; it is not a moral ideal.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "yke135",
+  "front": "Give two examples of Weber's ideal types.",
+  "back": "Bureaucracy and the Protestant ethic.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "9os7ch",
+  "front": "What are Blumer's three premises of symbolic interactionism?",
+  "back": "People act on meanings; meanings arise from interaction; they are modified through interpretation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "1b1gnmd",
+  "front": "Mead's distinction between 'I' and 'Me'?",
+  "back": "'I' is the spontaneous self; 'Me' is the internalised attitudes of others.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "sz734f",
+  "front": "What is Cooley's looking-glass self?",
+  "back": "Self-image formed by imagining how others see and judge us.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "1klx7v",
+  "front": "What is Schutz's phenomenological sociology?",
+  "back": "It studies how people build a shared, taken-for-granted life-world through typifications.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "ze8p7l",
+  "front": "Berger and Luckmann's thesis?",
+  "back": "Reality is socially constructed through externalisation, objectivation and internalisation (1966).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "r7t379",
+  "front": "What is ethnomethodology?",
+  "back": "Garfinkel's study of the methods members use to make everyday life orderly and intelligible.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "hc5jpl",
+  "front": "Define indexicality and reflexivity in ethnomethodology.",
+  "back": "Meaning depends on context; accounts help constitute the situations they describe.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "ds4g6g",
+  "front": "What is Geertz's thick description?",
+  "back": "Describing action together with its layers of cultural meaning.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "mdj0iw",
+  "front": "What is hermeneutics?",
+  "back": "The theory of interpretation, moving between parts and whole (the hermeneutic circle).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "hjc1aq",
+  "front": "What methods do non-positivists prefer?",
+  "back": "Participant observation, unstructured interviews, life histories, case studies and ethnography.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "kdjhvb",
+  "front": "Main criticism of non-positivist methods?",
+  "back": "Limited generalisation and replication, and risk of researcher bias.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "non-positivist-methodologies"
+  ]
+ },
+ {
+  "id": "14xzxr8",
+  "front": "Outline: 'Can sociology be a science?'",
+  "back": "Define science; positivist case; interpretive objections; Popper and Kuhn; conclude it is a science with its own logic.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "16veyfz",
+  "front": "Outline: 'Is value-free sociology possible?'",
+  "back": "Fact and value; Durkheim; Weber; Gouldner, Becker, Myrdal; feminist views; conclude on reflexive objectivity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "oyfiaj",
+  "front": "Outline: positivism versus interpretivism.",
+  "back": "Ontology, epistemology, methods, thinkers, critiques and complementarity through mixed methods.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "7w64xu",
+  "front": "Indian example of reflexivity in fieldwork.",
+  "back": "Srinivas's The Remembered Village reflects on how his caste and position shaped access and understanding.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch2",
+   "answer-writing"
+  ]
+ }
+]
