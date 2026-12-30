@@ -1,0 +1,17 @@
+:root{color-scheme:light;--desk:#dfe6e4;--card:#fff;--ink:#1d2b3a;--rule:#c5d8ee;--margin:#c8414b;--btn:#24558a;--on:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--desk:#151d24;--card:#212d37;--ink:#e6edf2;--rule:#354b63;--margin:#e0707a;--btn:#8dbbeb;--on:#10202f}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:36rem;padding:1rem;background:var(--desk);color:var(--ink);font:1.05rem/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1{font-size:1.6rem;margin:0 0 .5rem}
+nav,.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+button,.file{font:inherit;padding:.55rem .9rem;border:2px solid var(--btn);border-radius:6px;background:var(--btn);color:var(--on);cursor:pointer}
+nav button,button.quiet{background:none;color:var(--ink)}
+input{font:inherit;width:100%;padding:.5rem;margin:.2rem 0 .8rem;border:1px solid var(--rule);border-radius:6px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--margin);outline-offset:2px}
+.deck{padding:.8rem 0;border-bottom:2px solid var(--rule)}
+.card{min-height:14rem;padding:2rem 1rem 2rem 3rem;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:4px;
+  background:linear-gradient(90deg,transparent 2rem,var(--margin) 2rem,var(--margin) calc(2rem + 2px),transparent 0),
+  repeating-linear-gradient(transparent 0 1.9rem,var(--rule) 1.9rem 2rem),var(--card);line-height:2rem}
+.card hr{border:0;border-top:2px dashed var(--margin)}
+.row button{flex:1}
+#msg{font-weight:700;min-height:1.5em;margin:0}
