@@ -1,0 +1,596 @@
+[
+ {
+  "id": "vnxid7",
+  "front": "Which perspectives and thinkers does Paper 2's first unit cover?",
+  "back": "Indology (G.S. Ghurye), structural functionalism (M.N. Srinivas) and Marxist sociology (A.R. Desai).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "overview"
+  ]
+ },
+ {
+  "id": "1jovr47",
+  "front": "What is a sociological perspective?",
+  "back": "A standpoint with its own assumptions, concepts and methods for interpreting society.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "overview"
+  ]
+ },
+ {
+  "id": "1gu3837",
+  "front": "Distinguish 'book view' from 'field view'.",
+  "back": "Understanding society from texts vs from direct fieldwork.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "overview"
+  ]
+ },
+ {
+  "id": "usos2i",
+  "front": "What is the Indological perspective?",
+  "back": "Understanding Indian society through classical texts, language, history and civilisational traditions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "16qy5ih",
+  "front": "What sources does Indology use?",
+  "back": "Vedas, Dharmashastras, epics, legal texts, inscriptions and literature.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1rbgmb6",
+  "front": "Who are associated with Indological or textual approaches besides Ghurye?",
+  "back": "Louis Dumont, Irawati Karve and K.M. Kapadia used them in varying degrees.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1ws5t4h",
+  "front": "Why is Ghurye called a founder of Indian sociology?",
+  "back": "He led the Bombay department for decades, trained many scholars and founded the Indian Sociological Society.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "12vtghj",
+  "front": "Which journal is linked with the Indian Sociological Society?",
+  "back": "Sociological Bulletin.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "auu7wd",
+  "front": "Which methods did Ghurye combine?",
+  "back": "Textual and historical study with empirical work.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "r4vqjh",
+  "front": "Name Ghurye's major work on caste.",
+  "back": "Caste and Race in India (1932).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "v3vxnk",
+  "front": "Ghurye's six features of caste?",
+  "back": "Segmental division, hierarchy, restrictions on food and social intercourse, civil and religious disabilities and privileges, limited choice of occupation and restrictions on marriage.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1e0w08u",
+  "front": "How did Ghurye explain the origin of caste?",
+  "back": "He linked it to Indo-Aryan Brahmanical endogamy and racial mixing, later spreading across India.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "qxu34e",
+  "front": "What was Ghurye's view of tribes?",
+  "back": "They were 'backward Hindus' who should be assimilated into the wider society.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "d5942b",
+  "front": "With whom did Ghurye's view on tribes contrast?",
+  "back": "Verrier Elwin, who favoured protecting tribes from disruptive outside contact.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "cv0t7u",
+  "front": "What did Ghurye study in Indian Sadhus?",
+  "back": "Ascetic orders and their role in preserving and renewing Hindu tradition.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1v9hdpy",
+  "front": "How did Ghurye view Indian unity?",
+  "back": "As a civilisational and cultural unity rooted largely in Hindu tradition.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "11b093w",
+  "front": "What is Ghurye's concept of 'rurban' development?",
+  "back": "Combining urban facilities with the benefits of rural life.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1gqv5hs",
+  "front": "How did Ghurye view kinship?",
+  "back": "He compared Indo-European kinship terms and practices to show cultural continuities (Family and Kin in Indo-European Culture).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1pojaxt",
+  "front": "Strengths of Ghurye's approach?",
+  "back": "Historical depth, civilisational breadth and a wide range of themes.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "13ydydg",
+  "front": "Criticisms of Ghurye's Indology?",
+  "back": "Brahmanical and Hindu bias, reliance on texts, and neglect of lived diversity and conflict.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "indology-and-ghurye"
+  ]
+ },
+ {
+  "id": "1qa7n4w",
+  "front": "What is the structural-functional perspective?",
+  "back": "Studying how parts of a social structure are interrelated and help maintain the whole.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "ph3111",
+  "front": "Whose influence shaped Srinivas's functionalism?",
+  "back": "A.R. Radcliffe-Brown and E.E. Evans-Pritchard at Oxford.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "oqfxrq",
+  "front": "Why did Srinivas stress the field view?",
+  "back": "Texts give an idealised picture; fieldwork shows how society actually works.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "thfg33",
+  "front": "Which work introduced Sanskritisation?",
+  "back": "Religion and Society among the Coorgs of South India (1952).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "1nwk06",
+  "front": "Define Sanskritisation.",
+  "back": "A low caste, tribe or group changing customs, ritual and way of life towards those of a higher, often twice-born, caste.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "hxesjv",
+  "front": "Does Sanskritisation change the caste structure?",
+  "back": "It brings positional change, not structural change.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "x64dhb",
+  "front": "What is Westernisation for Srinivas?",
+  "back": "Changes in Indian society and culture from over 150 years of British rule, in technology, institutions, ideology and values.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "175e3bs",
+  "front": "What is dominant caste?",
+  "back": "A caste that is numerically strong and commands economic and political power, with a reasonably high ritual rank.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "an639x",
+  "front": "Which other attributes of dominance did Srinivas note?",
+  "back": "Western education and government jobs.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "16utv27",
+  "front": "Which caste groups were dominant in Rampura?",
+  "back": "Peasant Okkaligas.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "1dlh7ba",
+  "front": "What is Srinivas's view of caste and varna?",
+  "back": "Varna is an all-India textual model; jati is the local, lived reality with fluid ranking.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "1aw4qxj",
+  "front": "What is The Remembered Village?",
+  "back": "Srinivas's 1976 account of Rampura, written from memory after his notes were burnt.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "1ov0rap",
+  "front": "What political concept did Srinivas popularise?",
+  "back": "The 'vote bank'.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "1scje45",
+  "front": "What is secularisation in Srinivas's account?",
+  "back": "The declining role of religious ideas of purity in everyday life, with growing rationalism.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "9cr1kq",
+  "front": "Strengths of Srinivas's approach?",
+  "back": "Intensive fieldwork, concepts rooted in Indian reality and attention to change.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "19n3tyg",
+  "front": "Criticisms of Srinivas?",
+  "back": "Upper-caste lens, emphasis on consensus and neglect of conflict, exploitation and Dalit perspectives.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "structural-functionalism-and-srinivas"
+  ]
+ },
+ {
+  "id": "mr8t5v",
+  "front": "What is the Marxist perspective on Indian society?",
+  "back": "Analysis through material conditions, class relations, property and conflict.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1j9gqqy",
+  "front": "What method did A.R. Desai use?",
+  "back": "Historical and dialectical materialism.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1kutsh3",
+  "front": "Name Desai's classic work.",
+  "back": "Social Background of Indian Nationalism (1948).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "suav06",
+  "front": "What is Desai's thesis on nationalism?",
+  "back": "It arose from material changes under colonial capitalism, which created new classes and conflicts with British interests.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1fx6sg0",
+  "front": "Which changes did Desai see as laying the ground for nationalism?",
+  "back": "New land systems, commercialised agriculture, decline of artisans, modern industry, transport, education and the press.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1c3bmbs",
+  "front": "Which new classes did Desai identify?",
+  "back": "Zamindars, tenants, agricultural labourers, merchants, moneylenders, industrialists, workers and the professional middle class.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "4ssfdf",
+  "front": "Desai's phases of the national movement?",
+  "back": "Five phases, each with a widening or changing social base, beginning with the intelligentsia and reaching wider masses.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1binpm9",
+  "front": "How did Desai view the post-Independence state?",
+  "back": "As a bourgeois state that promoted capitalist development.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "16y2fex",
+  "front": "What was Desai's view of rural development programmes?",
+  "back": "Land reforms and community development mainly benefited propertied classes.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "1gykz6p",
+  "front": "Name other works by Desai.",
+  "back": "Rural Sociology in India; Peasant Struggles in India; State and Society in India; India's Path of Development.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "u0psbk",
+  "front": "How did Desai view tradition?",
+  "back": "Traditions are rooted in economic relations and change as those relations change.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "h9ug7t",
+  "front": "Criticisms of Desai?",
+  "back": "Economic reductionism and limited attention to caste, religion and culture as independent forces.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "marxist-sociology-and-desai"
+  ]
+ },
+ {
+  "id": "uua4f3",
+  "front": "Compare the sources of data for Ghurye, Srinivas and Desai.",
+  "back": "Texts and history; intensive fieldwork; historical and economic evidence.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ },
+ {
+  "id": "2lzunh",
+  "front": "Compare their central units of analysis.",
+  "back": "Civilisation and tradition; social structure such as village and caste; class and mode of production.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ },
+ {
+  "id": "192u0fr",
+  "front": "Compare their views on change.",
+  "back": "Cultural continuity with adaptation; mobility within structure; class conflict and structural transformation.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ },
+ {
+  "id": "tic6kn",
+  "front": "Outline: relevance of Indology today.",
+  "back": "Meaning, Ghurye's contribution, value of texts, limits, combining text and field.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ },
+ {
+  "id": "xjjd7f",
+  "front": "Outline: Is Sanskritisation still relevant?",
+  "back": "Concept, examples, reservation politics, identity assertion, de-Sanskritisation, verdict.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ },
+ {
+  "id": "kqzar3",
+  "front": "Outline: Marxist contribution to Indian sociology.",
+  "back": "Desai's method, nationalism, state, agrarian relations; limits on caste; continuing use.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch1",
+   "comparison-and-answer-writing"
+  ]
+ }
+]
