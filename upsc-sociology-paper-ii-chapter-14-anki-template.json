@@ -1,0 +1,1410 @@
+[
+ {
+  "id": "1m45kwp",
+  "front": "What is population dynamics?",
+  "back": "The study of short- and long-term changes in population size, growth, age-sex composition and spatial distribution.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "17n9vww",
+  "front": "What is demography?",
+  "back": "The systematic/scientific study of population size, structure, distribution and trends.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "13vt334",
+  "front": "Distinguish formal demography from social demography.",
+  "back": "Formal demography measures population indicators statistically (birth/death rates, TFR, sex ratio); social demography analyses their social causes, patterns and consequences.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "wp4a7m",
+  "front": "Define population growth.",
+  "back": "Change in population size over time; it may be positive or negative depending principally on births and deaths, with migration affecting local and national totals.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "fg6bgt",
+  "front": "What are the three components of population change?",
+  "back": "Fertility/births, mortality/deaths and migration.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "lfpg06",
+  "front": "Distinguish population composition from population distribution.",
+  "back": "Composition describes characteristics such as age, sex, language and religion; distribution refers to the spatial spread of people across regions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3crpiw",
+  "front": "Define crude birth rate (CBR).",
+  "back": "Number of live births in a year per 1,000 persons in the mid-year population.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "d76fvv",
+  "front": "Define crude death rate (CDR).",
+  "back": "Number of deaths in a year per 1,000 persons in the mid-year population.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "198chyl",
+  "front": "Define total fertility rate (TFR).",
+  "back": "Average number of children a woman would bear over her reproductive years if current age-specific fertility rates prevailed.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "15vgl7x",
+  "front": "What is replacement-level fertility?",
+  "back": "The fertility level at which a generation of women, on average, has enough daughters to replace itself; conventionally about 2.1 births per woman in low-mortality settings.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1vxa8jd",
+  "front": "What is the dependency ratio?",
+  "back": "Ratio of the dependent age groups (typically children and older persons) to the working-age population; it indicates the potential support burden.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "5isk3v",
+  "front": "What is demographic transition theory?",
+  "back": "A theory linking population change to socioeconomic development through shifts from high birth and death rates to low birth and death rates.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1r14l5j",
+  "front": "Who is associated with demographic transition theory?",
+  "back": "Frank W. Notestein is a major proponent of the demographic transition framework.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "xvuvzo",
+  "front": "Describe Stage 1 of demographic transition.",
+  "back": "High birth and death rates produce low or relatively stable population growth; limited healthcare, sanitation and high infant mortality coexist with agrarian demand for family labour.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "to700j",
+  "front": "Describe Stage 2 of demographic transition.",
+  "back": "Death rates fall due to improvements in food supply, sanitation and healthcare while birth rates remain high, producing rapid population growth.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "pgj41e",
+  "front": "Describe Stage 3 of demographic transition.",
+  "back": "Birth rates decline while death rates remain low; urbanisation, education, female empowerment, contraception and rising child-rearing costs moderate population growth.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "l8v829",
+  "front": "Describe Stage 4 of demographic transition.",
+  "back": "Both birth and death rates are low; population growth stabilises and may become negative as fertility remains below replacement.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "u6yb72",
+  "front": "What is a key limitation of demographic transition theory?",
+  "back": "It can overgeneralise a Western historical sequence and understate the role of policy, culture, inequality and uneven development in shaping demographic change.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "acqmfo",
+  "front": "What is demographic dividend?",
+  "back": "Potential economic benefit arising when the working-age share of the population rises relative to dependants, lowering the dependency burden.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1bscj5t",
+  "front": "Why is a demographic dividend not automatic?",
+  "back": "It requires healthy, educated and skilled workers, adequate productive employment, gender inclusion and institutions capable of converting labour supply into productivity.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1hkm3rv",
+  "front": "How can a demographic dividend become a demographic disaster?",
+  "back": "If education and skills are weak and job creation lags behind labour-force growth, unemployment, underemployment, informality and social frustration can rise.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "si4t7p",
+  "front": "How does a falling dependency ratio support growth?",
+  "back": "It can raise household savings and investment, expand the labour supply and fiscal space, and increase consumption—provided employment and productivity rise.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "xk2462",
+  "front": "How does Marx’s reserve army of labour illuminate demographic dividend debates?",
+  "back": "A large labour surplus may benefit capital through wage pressure and precarious work; a youthful population is not necessarily empowered without decent employment and labour rights.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "b3i9xj",
+  "front": "What do David Bloom and Jeffrey Williamson emphasise in demographic dividend analysis?",
+  "back": "They highlight how a falling dependency ratio can support economic growth through higher savings, investment and a larger productive workforce.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "gpte3t",
+  "front": "What is population distribution?",
+  "back": "The spatial pattern through which people are dispersed or concentrated across a geographical area.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "bq5uoj",
+  "front": "What demographic factors shape population distribution?",
+  "back": "Fertility, mortality and migration: natural increase changes population size, while migration redistributes people between places.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1wdku19",
+  "front": "How do economic activities shape population distribution?",
+  "back": "Employment opportunities attract people to industrial, commercial and service centres, while declining rural livelihoods can generate out-migration.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "18xnw4u",
+  "front": "Explain Lewis’s dual-sector model in relation to migration.",
+  "back": "W. Arthur Lewis describes labour transfer from a traditional, surplus-labour agricultural sector to a modern capitalist/industrial sector; in India, limited formal absorption can leave migrants in precarious informal work.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1sdyoj6",
+  "front": "What is the Lewis turning point?",
+  "back": "The point at which surplus labour in the traditional sector is largely absorbed, so further labour demand begins to raise wages.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "afumqj",
+  "front": "How does education influence population distribution?",
+  "back": "Educational institutions and knowledge-intensive employment attract students and skilled workers, concentrating human and cultural capital in selected urban centres.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1e5lfgl",
+  "front": "How can Bourdieu’s cultural capital explain spatial inequality?",
+  "back": "Educational and cultural resources cluster in advantaged regions and institutions, reproducing unequal access to credentials, networks and mobility.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1nc3xx3",
+  "front": "How does urban land development affect population distribution?",
+  "back": "Planning, real-estate investment and land speculation shape density and access; redevelopment and rising rents may displace lower-income residents to peripheries.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "h9q3bs",
+  "front": "How does David Harvey help explain urban population redistribution?",
+  "back": "His analysis of urbanisation and capital accumulation highlights how investment, property markets and redevelopment reshape urban space and displace vulnerable groups.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1cqov01",
+  "front": "What is chain migration?",
+  "back": "Migration facilitated by social networks of earlier migrants who provide information, accommodation, employment leads and support to later migrants.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "j7qyve",
+  "front": "How can caste networks shape migration?",
+  "back": "Caste and community networks may reduce the risks of rural–urban migration by providing contacts, housing and job information, while also reproducing segmented labour markets.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "r232t3",
+  "front": "What is ghettoisation in the context of population distribution?",
+  "back": "The spatial concentration or segregation of groups along caste, religious, ethnic or regional lines, often shaped by discrimination, insecurity and unequal housing access.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "w4gpzr",
+  "front": "How does patriarchy shape migration?",
+  "back": "Gender norms influence who migrates, why they migrate and where they settle; women’s migration is often tied to marriage and patrilocal residence, while men more often migrate for work.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1a8f93j",
+  "front": "What is feminisation of migration in India?",
+  "back": "The substantial presence of women among internal migrants, much of it associated with marriage-related migration; this must be distinguished from independent labour migration.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1cwlu3z",
+  "front": "How do political factors alter population distribution?",
+  "back": "War, conflict, discrimination, state policies and development projects can produce refugee flows, forced displacement, reverse migration and new settlement patterns.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "zrs8ed",
+  "front": "How did Partition affect population distribution?",
+  "back": "Partition produced large-scale cross-border displacement and a major redistribution of populations, reshaping demographic and social structures in affected regions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1rrkim2",
+  "front": "How can development projects produce demographic change?",
+  "back": "Dams, mines and infrastructure projects may displace communities, alter livelihoods and trigger resettlement and migration, disproportionately affecting marginalised and tribal groups.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3ubqb",
+  "front": "How do environmental factors shape population distribution?",
+  "back": "Climate, terrain, water, soil, minerals and natural hazards affect habitability, livelihoods, settlement density and displacement.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "8f7aby",
+  "front": "How can resource extraction create spatial inequality?",
+  "back": "Resource-rich regions may attract labour and investment while profits flow outward and local communities face displacement, precarious work and environmental costs.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1hidvcg",
+  "front": "What is reverse migration?",
+  "back": "Movement of migrants back from destination areas to their places of origin, temporarily or permanently, often due to economic, political, social or environmental pressures.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1q45orp",
+  "front": "Identify major causes of reverse migration.",
+  "back": "Job loss, insecure informal work, discrimination, conflict, natural disasters, health emergencies and disruptions such as the COVID-19 lockdown.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1ez3o6h",
+  "front": "What are consequences of reverse migration?",
+  "back": "It redistributes population and labour, increases pressure on rural livelihoods and services, changes household composition, and may create labour shortages in destination centres.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "fp8hni",
+  "front": "Define migration.",
+  "back": "Movement from one place to another involving a change of residence, temporarily or permanently, within or across national boundaries.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "12x8xjw",
+  "front": "Distinguish internal and international migration.",
+  "back": "Internal migration occurs within a country; international migration crosses national borders. Both may be temporary or permanent.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1wwlfez",
+  "front": "Distinguish seasonal and permanent migration.",
+  "back": "Seasonal migration is temporary and linked to recurring work or livelihood cycles; permanent migration involves a lasting change of residence.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "7xjuyr",
+  "front": "What are push and pull factors in migration?",
+  "back": "Push factors make the place of origin difficult to remain in (poverty, conflict, distress); pull factors attract migrants to destinations (jobs, safety, education and services).",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "o9iyzy",
+  "front": "What are economic causes of migration?",
+  "back": "Search for employment, higher wages, better working conditions, livelihood security and access to markets.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "h496nq",
+  "front": "What are social causes of migration?",
+  "back": "Marriage, family reunification, education, social mobility, improved living standards and escape from discrimination.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "93u4g8",
+  "front": "What are political causes of migration?",
+  "back": "War, civil conflict, persecution, political instability, discriminatory policies and state-led displacement.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "ra2w13",
+  "front": "What are environmental causes of migration?",
+  "back": "Floods, droughts, cyclones, earthquakes, climate stress and ecological degradation that undermine habitation or livelihoods.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1te350h",
+  "front": "Explain the gravity model of migration.",
+  "back": "The model compares migration flows to gravitational attraction: larger populations generate stronger attraction, while distance generally reduces interaction and movement.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "s8jk3t",
+  "front": "What is Stouffer’s intervening-opportunities approach?",
+  "back": "Migration is shaped not simply by distance but by the opportunities available between origin and destination; intervening opportunities can reduce movement to farther destinations.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "2osa4u",
+  "front": "How does Jan Breman’s concept of footloose labour illuminate Indian migration?",
+  "back": "It describes mobile, insecure labour that moves between sites of work and remains weakly attached to stable employment, reflecting precarious informal-sector livelihoods.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "f92iij",
+  "front": "What is population policy?",
+  "back": "A set of state measures intended to influence population change, including fertility, mortality, migration, population composition and access to reproductive services.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "12wxato",
+  "front": "Why is India’s 1952 family planning programme significant?",
+  "back": "India became the first country to launch a national family planning programme, making population policy an explicit part of state planning.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "s87t5m",
+  "front": "What was the significance of the 1976 population policy announcement?",
+  "back": "It marked a more direct and coercive phase of population-control policy during the Emergency, contributing to public distrust after forced sterilisation drives.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "g2o8jx",
+  "front": "What changed in the 1977 population policy approach?",
+  "back": "The post-Emergency Janata government moved away from coercive population control and emphasised voluntary family planning.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "iu7bbh",
+  "front": "State the broad objectives of National Population Policy 2000.",
+  "back": "Immediate: meet unmet contraception and health-service needs; medium term: achieve replacement-level fertility; long term: move towards population stabilisation.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "yl8kcl",
+  "front": "What is the rights-based significance of family planning?",
+  "back": "It enables individuals and couples to decide freely and responsibly the number and spacing of children, while protecting reproductive health and autonomy.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "5im3n9",
+  "front": "What is a major critique of India’s sterilisation-centred population policy?",
+  "back": "The burden has fallen disproportionately on women, often through female sterilisation, reflecting gendered assumptions and insufficient attention to informed choice and reproductive rights.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1v1rkpx",
+  "front": "What did Gita Sen emphasise in her critique of population policy?",
+  "back": "Population policy should prioritise women’s reproductive health, rights and agency rather than treating women merely as instruments of demographic targets.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "18obldz",
+  "front": "What was M.S. Swaminathan’s concern regarding population control?",
+  "back": "The responsibility for population control should not be placed entirely on women; male participation, including vasectomy, should be promoted.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1gbc1ay",
+  "front": "How can population policy become coercive?",
+  "back": "When targets, incentives or disincentives override informed consent and bodily autonomy, producing forced sterilisation, discrimination or denial of reproductive rights.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "xy7bdz",
+  "front": "What is reproductive health according to WHO?",
+  "back": "A state of complete physical, mental and social well-being in all matters relating to the reproductive system, not merely the absence of disease or infirmity.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1jzu2dd",
+  "front": "What is the significance of the Reproductive and Child Health programme?",
+  "back": "It sought to improve reproductive, maternal and child health, including reducing infant, child and maternal mortality and expanding integrated services.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1x8pmoe",
+  "front": "Define infant mortality rate (IMR).",
+  "back": "Number of deaths of infants below one year of age per 1,000 live births in a given period.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3q8iox",
+  "front": "Define neonatal mortality rate (NMR).",
+  "back": "Number of deaths during the first 28 days of life per 1,000 live births.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "16tevki",
+  "front": "Define under-five mortality rate.",
+  "back": "Probability or rate of children dying before completing five years of age, commonly expressed per 1,000 live births.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "7hs9gb",
+  "front": "Define maternal mortality ratio (MMR).",
+  "back": "Number of maternal deaths related to pregnancy or its management per 100,000 live births during a specified period.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3e528l",
+  "front": "What social factors contribute to high infant and child mortality?",
+  "back": "Poverty, malnutrition, poor maternal education, early marriage, inadequate sanitation and clean water, weak healthcare access and incomplete immunisation.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "qy0y71",
+  "front": "Why is mortality a sociological indicator?",
+  "back": "Mortality reflects unequal access to healthcare, nutrition, sanitation and resources, revealing class, gender and regional inequalities as well as state capacity.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "wxf1mu",
+  "front": "How does the Marxist perspective interpret mortality?",
+  "back": "Death is socially stratified: poverty and class position shape exposure to risks and access to quality healthcare, producing unequal chances of survival.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "139kvem",
+  "front": "How does Amartya Sen’s capability approach interpret mortality?",
+  "back": "Preventable mortality signals deprivation of basic capabilities and failures to secure substantive freedoms, health, nutrition and access to essential services.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "og4j7f",
+  "front": "What is epidemiological transition theory?",
+  "back": "Abdel Omran’s theory explains shifts in dominant causes of death as societies develop, broadly from infectious and deficiency-related diseases towards chronic and degenerative conditions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "vn2fao",
+  "front": "How has India’s disease burden changed with development?",
+  "back": "Improved sanitation, vaccination and healthcare reduced many communicable-disease risks, while urbanisation and lifestyle changes have increased the importance of non-communicable diseases.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "osxbwx",
+  "front": "How does demographic transition theory explain declining mortality?",
+  "back": "Death rates fall as food supply, public health, sanitation, vaccination and medical services improve, often before fertility declines.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "cvy205",
+  "front": "What is ageing of population?",
+  "back": "A rise in the proportion of older persons, often accompanied by a declining share of children, due to lower fertility and increased life expectancy.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "19nfazo",
+  "front": "Why is population ageing gendered in India?",
+  "back": "Women tend to live longer and are more likely to experience widowhood, economic dependence, limited property ownership and gaps in pension and healthcare access.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1pka3xq",
+  "front": "What are key challenges associated with ageing?",
+  "back": "Chronic illness and disability, inadequate income and pensions, social isolation, loss of roles, elder abuse, care deficits and gendered vulnerability.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "hs3olf",
+  "front": "What is active ageing?",
+  "back": "WHO’s approach of optimising opportunities for health, participation and security to enhance quality of life as people age.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "nuyvav",
+  "front": "Distinguish active ageing from healthy ageing.",
+  "back": "Active ageing emphasises health, participation and security; healthy ageing emphasises developing and maintaining the functional ability that enables well-being in older age.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1b62n8k",
+  "front": "What is the silver economy?",
+  "back": "Economic activities, products and services designed to meet the needs and purchasing potential of older persons, including healthcare, housing, mobility and leisure.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1e102ch",
+  "front": "What is the longevity dividend?",
+  "back": "Potential social and economic gains from longer life expectancy when older people remain healthy, skilled, productive and socially engaged.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "wltg61",
+  "front": "What does disengagement theory argue about ageing?",
+  "back": "It views ageing as involving a gradual, often mutual withdrawal of older people from social roles and institutions; critics argue it underplays agency and continued contribution.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1xm664q",
+  "front": "What is the modernisation theory of ageing?",
+  "back": "Cowgill and Holmes associate modernisation with declining status and authority of older people as industrialisation, urbanisation, education and changing family structures transform social roles.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "j5ajqj",
+  "front": "How does the political economy perspective explain ageing?",
+  "back": "It links older people’s vulnerability to capitalist labour markets, class inequality and the devaluation of those considered economically non-productive.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "b48229",
+  "front": "How does a feminist perspective analyse ageing?",
+  "back": "It highlights the cumulative effects of gender inequality across the life course, including widowhood, unpaid care work, low savings, weak property rights and unequal pensions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3yatqw",
+  "front": "How does intersectionality deepen the study of elderly women?",
+  "back": "It shows how age combines with gender, class, caste, disability and widowhood to produce distinct and compounded forms of disadvantage.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "xm4bcq",
+  "front": "What is ageism?",
+  "back": "Stereotyping, prejudice or discrimination against people because of their age, often treating older persons as dependent, unproductive or incapable.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "19zw5g",
+  "front": "How can nuclearisation affect older persons?",
+  "back": "It may weaken everyday intergenerational support and increase isolation, although outcomes vary and nuclear families can also provide effective care.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "5zg2n5",
+  "front": "What is the care economy in relation to ageing?",
+  "back": "The paid and unpaid work and services involved in supporting children, older persons and people needing assistance; ageing increases demand for long-term and geriatric care.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "ncx30h",
+  "front": "What policy orientation is needed for ageing societies?",
+  "back": "Move beyond charity towards rights, dignity and autonomy through age-friendly environments, accessible healthcare, social protection, community participation and adequate care services.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "wxfaz2",
+  "front": "Define sex ratio in the Indian census convention.",
+  "back": "Number of females per 1,000 males in a population.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "f4djn3",
+  "front": "Why is sex ratio a sociological indicator?",
+  "back": "It reflects gender relations, son preference, women’s health and status, migration patterns and broader structures of patriarchy and inequality.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "2qbhvs",
+  "front": "What is the difference between overall sex ratio and sex ratio at birth?",
+  "back": "Overall sex ratio counts females per 1,000 males across the whole population; sex ratio at birth measures the female-to-male balance among births.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "6ae1qf",
+  "front": "What is the missing women thesis?",
+  "back": "Amartya Sen’s argument that excess female mortality, rooted in gender discrimination and unequal access to nutrition and healthcare, produces fewer women than would be expected.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "cm5b7a",
+  "front": "How does son preference contribute to an adverse sex ratio?",
+  "back": "It can encourage sex selection, differential care and nutrition, neglect of girls and continued childbearing until a son is born.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "2wpjwe",
+  "front": "How does patrilineal kinship reinforce son preference?",
+  "back": "Sons are often expected to continue lineage, inherit property and provide old-age support, while daughters may be viewed as transferring to another family after marriage.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "fo8ji0",
+  "front": "How does Amartya Sen explain son preference?",
+  "back": "He links it to perceived higher economic returns from sons and expectations that sons will provide old-age support within patrilineal systems.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1wxivu8",
+  "front": "What did S.B. Agnihotri highlight about adverse sex ratios?",
+  "back": "He situated sex-selective abortion and son preference within wider Asian patterns of gender discrimination.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "4cwtf0",
+  "front": "What factors contribute to adverse sex ratios?",
+  "back": "Sex-selective practices, female infanticide, neglect of girls’ health and nutrition, maternal mortality, early marriage and patriarchal son preference.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "14qjsk6",
+  "front": "How can female education improve demographic outcomes?",
+  "back": "It can delay marriage, increase reproductive knowledge and agency, improve maternal and child health and support lower fertility.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "3rg8q6",
+  "front": "How can migration affect regional sex ratios?",
+  "back": "Male-selective labour migration can lower the female share in destination cities and raise it in source areas; marriage migration can produce different regional effects.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "18j3wah",
+  "front": "How does cultural lag help explain sex selection?",
+  "back": "Modern small-family norms may coexist with persistent traditional son preference, intensifying pressure to ensure that a limited number of births includes a son.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "anhj5y",
+  "front": "How does Uma Chakravarti’s concept of Brahmanical patriarchy aid sex-ratio analysis?",
+  "back": "It links gender subordination to caste, control of female sexuality, marriage and lineage, helping explain the institutional roots of son preference.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "k4quex",
+  "front": "What is the relationship between fertility decline and women’s agency?",
+  "back": "Lower fertility may reflect greater education, autonomy and control over reproductive decisions; it should not be assumed to indicate empowerment unless choice and rights are secured.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1fnolv8",
+  "front": "How does John Caldwell’s wealth-flow theory explain fertility decline?",
+  "back": "Fertility falls when intergenerational wealth flows reverse: children shift from contributing labour and support to requiring substantial parental investment in education, health and upbringing.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "qscd1z",
+  "front": "How does urbanisation influence fertility?",
+  "back": "Urban living raises the cost of child-rearing, reduces the economic value of child labour, expands education and employment and encourages smaller-family norms.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "zwvh1e",
+  "front": "How does female labour-force participation affect fertility?",
+  "back": "It can raise the opportunity cost of childbearing and childcare, contributing to lower fertility when women have access to education, work and reproductive autonomy.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "x9yhzz",
+  "front": "How do Kingsley Davis and Judith Blake explain social determinants of fertility?",
+  "back": "They identify intermediate variables affecting intercourse, conception and gestation, showing how social structure influences fertility through marriage, contraception, abortion and pregnancy outcomes.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1gmdf0c",
+  "front": "Name the three groups of intermediate fertility variables in Davis and Blake’s framework.",
+  "back": "Variables affecting exposure to intercourse; variables affecting conception; and variables affecting gestation and birth.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "j33re0",
+  "front": "What factors affect exposure to intercourse in Davis and Blake’s framework?",
+  "back": "Age at marriage, duration and stability of marriage, frequency of intercourse and celibacy.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "98xtgx",
+  "front": "What factors affect conception in Davis and Blake’s framework?",
+  "back": "Contraceptive use, infertility and cultural or behavioural practices affecting conception.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1jflbpl",
+  "front": "What factors affect gestation and birth in Davis and Blake’s framework?",
+  "back": "Induced abortion, foetal mortality and miscarriage, shaped by legal, social and healthcare conditions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1p3de83",
+  "front": "What six factors do Bhende and Kanitkar associate with fertility decline?",
+  "back": "Access to fertility control; abortion legislation; small-family norms; changing values; women’s workforce participation; and rising costs of child-rearing.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "7o026t",
+  "front": "What is the implication of fertility decline for human capital?",
+  "back": "Smaller families may allow greater investment per child in nutrition, health and education, strengthening the accumulation of human and cultural capital.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "cowdb6",
+  "front": "How can fertility decline contribute to population ageing?",
+  "back": "Fewer births reduce the proportion of children; when combined with longer life expectancy, the share of older persons rises.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "ahgtdn",
+  "front": "How can uneven fertility decline create regional tensions?",
+  "back": "Low-fertility regions may depend on migrants from higher-fertility regions, generating labour-market competition, cultural friction and debates over political representation.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1hr6u61",
+  "front": "How can migration and fertility interact in regional demography?",
+  "back": "Differences in fertility create uneven labour supplies, while migration redistributes working-age people and changes the age, sex and cultural composition of origin and destination regions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "beu0my",
+  "front": "What is the sociological significance of demographic data?",
+  "back": "Demographic indicators are not merely numbers; interpreted socially, they reveal inequalities in power, resources, gender relations, health, mobility and state capacity.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "v1qg86",
+  "front": "Why should population policy avoid a narrow population-control approach?",
+  "back": "A narrow control approach risks coercion and gender injustice; rights-based policy instead addresses health, education, poverty, gender equality and voluntary reproductive choice.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "uz0x9d",
+  "front": "How can the demographic dividend be made inclusive?",
+  "back": "Invest in universal quality education and healthcare, skill formation, decent work, women’s employment, social protection and balanced regional development.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "1rgxbkn",
+  "front": "How can ageing be reframed from burden to resource?",
+  "back": "Recognise older persons’ knowledge, care work, skills and civic contributions; enable participation through lifelong learning, flexible work and age-friendly institutions.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ },
+ {
+  "id": "vvq1zk",
+  "front": "What is the central sociological insight linking fertility, mortality and migration?",
+  "back": "All three are shaped by social institutions and inequalities: family and gender norms affect fertility, class and public services affect mortality, and labour markets, networks and power shape migration.",
+  "tags": [
+   "sociology",
+   "paper2",
+   "ch14",
+   "population-dynamics"
+  ]
+ }
+]
