@@ -1,0 +1,904 @@
+[
+ {
+  "id": "10ojq7a",
+  "front": "What are the three clauses of syllabus Chapter 3 (Research Methods and Analysis)?",
+  "back": "(a) Qualitative and quantitative methods; (b) techniques of data collection; (c) variables, sampling, hypothesis, reliability and validity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "1qz03zw",
+  "front": "What is quantitative research?",
+  "back": "Research that measures social phenomena numerically to find patterns, test hypotheses and generalise.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "141hjim",
+  "front": "What is qualitative research?",
+  "back": "Research that explores meanings, experiences and processes through rich non-numerical data.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "1osh5e6",
+  "front": "Which approach is linked to positivism, and which to interpretivism?",
+  "back": "Quantitative with positivism; qualitative with interpretivism. The link is a tendency, not a rule.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "1f0hhia",
+  "front": "Strengths of quantitative methods?",
+  "back": "Comparability, replication, wide coverage and statistical generalisation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "1afu2m3",
+  "front": "Limitations of quantitative methods?",
+  "back": "They can miss meaning and context and impose the researcher's categories.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "15wcyvq",
+  "front": "Strengths of qualitative methods?",
+  "back": "Depth, context, flexibility and access to actors' own meanings.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "13gk7ml",
+  "front": "Limitations of qualitative methods?",
+  "back": "Small samples, limited generalisation, hard replication and possible researcher bias.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "1hpsdyb",
+  "front": "What is mixed-methods research?",
+  "back": "Combining quantitative and qualitative methods in one study for breadth and depth.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "b4btfr",
+  "front": "What is Bryman's view of the divide?",
+  "back": "The two are often combined in practice; method choice need not follow rigidly from epistemology.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "qualitative-and-quantitative-methods"
+  ]
+ },
+ {
+  "id": "3amzbw",
+  "front": "What is a research design?",
+  "back": "The overall plan linking the research question to data collection and analysis.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1g89jw3",
+  "front": "Name the main purposes of research design.",
+  "back": "Exploratory, descriptive, explanatory and evaluative.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1roej62",
+  "front": "Distinguish cross-sectional from longitudinal studies.",
+  "back": "Cross-sectional studies observe at one point; longitudinal studies follow change over time.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1sq942a",
+  "front": "What is a panel study?",
+  "back": "A longitudinal study of the same individuals at repeated intervals.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "122d93n",
+  "front": "What is the comparative method?",
+  "back": "Comparing societies or groups to identify similarities, differences and causes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1ft2ciu",
+  "front": "What is a case study?",
+  "back": "Intensive study of a single unit such as a person, group, village or event.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1d9plsu",
+  "front": "What is a pilot study?",
+  "back": "A small trial run to test tools and feasibility before the main study.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "7kikg2",
+  "front": "Distinguish primary from secondary data.",
+  "back": "Primary data are collected firsthand for the study; secondary data already exist.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "research-design"
+  ]
+ },
+ {
+  "id": "1eppt29",
+  "front": "What is participant observation?",
+  "back": "The researcher takes part in the group's life while studying it.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1y7sb8h",
+  "front": "What is non-participant observation?",
+  "back": "The researcher observes without joining the activities.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "12g9lfb",
+  "front": "Distinguish covert from overt observation.",
+  "back": "In covert work the researcher's identity is hidden; in overt work it is disclosed.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "148eu88",
+  "front": "Who pioneered intensive participant-observation fieldwork in anthropology?",
+  "back": "Bronislaw Malinowski, in the Trobriand Islands.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "y3zg4a",
+  "front": "What is William F. Whyte's Street Corner Society?",
+  "back": "A participant-observation study of an Italian-American slum neighbourhood (1943).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1mlk04q",
+  "front": "What is the Hawthorne effect?",
+  "back": "People change behaviour because they know they are being studied.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1b4dgu3",
+  "front": "What is 'going native'?",
+  "back": "Identifying so closely with the group that critical distance is lost.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1qlx073",
+  "front": "Gold's four observer roles?",
+  "back": "Complete participant, participant-as-observer, observer-as-participant and complete observer.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "4oxqfm",
+  "front": "What is a social survey?",
+  "back": "Systematic collection of standardised information from a population or sample.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "z8br7u",
+  "front": "Questionnaire vs interview schedule?",
+  "back": "A questionnaire is filled in by the respondent; a schedule is filled in by the investigator.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "12o9rmg",
+  "front": "Open-ended vs closed-ended questions?",
+  "back": "Open-ended allow free answers; closed-ended offer fixed options that are easy to code.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1aotm5z",
+  "front": "Advantages of questionnaires?",
+  "back": "Cheap, quick, wide reach, anonymity and less interviewer influence.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1lmeyl0",
+  "front": "Limitations of questionnaires?",
+  "back": "Low response rates, need for literacy, no probing and possible misunderstanding.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "85djvj",
+  "front": "What is a leading question?",
+  "back": "One whose wording pushes the respondent towards a particular answer.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "649y5i",
+  "front": "Distinguish structured, semi-structured and unstructured interviews.",
+  "back": "Fixed questions; a guide with scope to probe; free-flowing conversation on a theme.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "u7nmy5",
+  "front": "What is a focused group discussion?",
+  "back": "A moderated group discussion that captures views and the interaction between them.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1dqzitv",
+  "front": "What is interviewer bias?",
+  "back": "Distortion of answers by the interviewer's identity, tone, expectations or recording.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "snz0pq",
+  "front": "What is rapport?",
+  "back": "A relationship of trust that helps respondents speak openly.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1u475zv",
+  "front": "What is content analysis?",
+  "back": "Systematic study of the content of documents or media, by counting or interpreting themes.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "chg8yk",
+  "front": "Give examples of secondary sources.",
+  "back": "Census, NSS and NFHS data, official records, archives, newspapers and diaries.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1w502la",
+  "front": "What is the life history method?",
+  "back": "Reconstructing a person's life to link biography with social context.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1p0br41",
+  "front": "Which classic study used letters and life histories?",
+  "back": "Thomas and Znaniecki's The Polish Peasant in Europe and America (1918-20).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "6p0ggb",
+  "front": "What is the genealogical method?",
+  "back": "Tracing kinship and descent ties to understand social organisation; developed by W.H.R. Rivers.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "jkcavc",
+  "front": "What is sociometry?",
+  "back": "Moreno's technique for mapping attraction and rejection within groups.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "fdal4r",
+  "front": "What is an experiment in social research?",
+  "back": "Manipulating an independent variable under controlled conditions to observe its effect.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "syr9cg",
+  "front": "What is Scott's four-part test for documents?",
+  "back": "Authenticity, credibility, representativeness and meaning.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "1f7l5kw",
+  "front": "What are key ethical principles of research?",
+  "back": "Informed consent, confidentiality, avoidance of harm and honest reporting.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "data-collection"
+  ]
+ },
+ {
+  "id": "jdemqt",
+  "front": "What is a concept, and what is a variable?",
+  "back": "A concept is an abstract idea; a variable is a measurable property that takes different values.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "h4fivg",
+  "front": "Independent vs dependent variable?",
+  "back": "The independent variable is the presumed cause; the dependent variable is the presumed effect.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "1g8qd80",
+  "front": "What is an intervening variable?",
+  "back": "One that links cause and effect: education affects income through occupation.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "xod7bk",
+  "front": "What is an extraneous or confounding variable?",
+  "back": "An outside factor that affects the outcome and can mislead the analysis.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "1d31c8v",
+  "front": "What is a spurious correlation?",
+  "back": "An apparent link produced by a third factor, e.g. ice-cream sales and drowning both rise with heat.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "knybwl",
+  "front": "What is operationalisation?",
+  "back": "Turning a concept into observable indicators.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "1yuybyf",
+  "front": "Name the four levels of measurement.",
+  "back": "Nominal, ordinal, interval and ratio.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "1jm4z3f",
+  "front": "Distinguish correlation from causation.",
+  "back": "Correlation is co-variation; causation also needs time order and elimination of rival explanations.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "variables"
+  ]
+ },
+ {
+  "id": "xbswuv",
+  "front": "What is sampling?",
+  "back": "Selecting a part of a population to draw conclusions about the whole.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "trcjl7",
+  "front": "What is a sampling frame?",
+  "back": "The list of population units from which the sample is drawn.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "1rpaen0",
+  "front": "Probability vs non-probability sampling?",
+  "back": "In probability sampling each unit has a known, non-zero chance of selection; otherwise it is non-probability.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "1202tuw",
+  "front": "What is simple random sampling?",
+  "back": "Every unit, and every sample of the same size, has an equal chance of selection.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "opo3it",
+  "front": "What is systematic sampling?",
+  "back": "Selecting every kth unit after a random start.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "yypq8",
+  "front": "What is stratified sampling?",
+  "back": "Dividing the population into strata and sampling randomly from each.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "4213n5",
+  "front": "What is cluster sampling?",
+  "back": "Randomly selecting natural groups and studying units within them.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "ia7m27",
+  "front": "What is quota sampling?",
+  "back": "Filling set quotas for categories by non-random selection.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "1t14xhk",
+  "front": "What is purposive sampling?",
+  "back": "Choosing cases deliberately for their relevance to the research question.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "1xhz04b",
+  "front": "What is snowball sampling?",
+  "back": "Existing respondents refer others; useful for hidden populations.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "qpsdcn",
+  "front": "Sampling error vs non-sampling error?",
+  "back": "Error from studying only a sample vs errors from design, response, recording or processing.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "sampling"
+  ]
+ },
+ {
+  "id": "9zo9dv",
+  "front": "What is a hypothesis?",
+  "back": "A tentative, testable statement about the relationship between variables.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "r9akfy",
+  "front": "Qualities of a good hypothesis?",
+  "back": "Clear, specific, testable, related to theory and matched to available techniques.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "1f6rhd6",
+  "front": "What is a null hypothesis?",
+  "back": "The statement of no relationship or difference, tested against the alternative.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "1cglwtx",
+  "front": "What are Type I and Type II errors?",
+  "back": "Rejecting a true null hypothesis; failing to reject a false one.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "kqp8oh",
+  "front": "Is a hypothesis necessary in all research?",
+  "back": "No. Exploratory and grounded-theory studies may generate hypotheses rather than start with them.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "1tb61xd",
+  "front": "What is grounded theory?",
+  "back": "Glaser and Strauss's approach of building theory inductively from data (1967).",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "hypothesis"
+  ]
+ },
+ {
+  "id": "ozecw6",
+  "front": "What is reliability?",
+  "back": "Consistency of results when measurement is repeated under similar conditions.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "1vll3l8",
+  "front": "What is validity?",
+  "back": "The extent to which a tool measures what it claims to measure.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "5h6yo0",
+  "front": "Can a measure be reliable but not valid?",
+  "back": "Yes. A scale that always reads 2 kg heavy is consistent but wrong.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "lg7nnh",
+  "front": "How is reliability checked?",
+  "back": "Test-retest, split-half, parallel forms and inter-observer agreement.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "xqr8zk",
+  "front": "Name the main types of measurement validity.",
+  "back": "Face, content, criterion and construct validity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "a60o5b",
+  "front": "Internal vs external validity?",
+  "back": "Soundness of the causal inference within a study vs its generalisability beyond it.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "1ypdy2",
+  "front": "Which methods tend to be high on reliability and which on validity?",
+  "back": "Standardised surveys on reliability; participant observation on validity of meaning. These are tendencies.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "reliability-and-validity"
+  ]
+ },
+ {
+  "id": "bziix8",
+  "front": "Outline: quantitative vs qualitative methods.",
+  "back": "Philosophy, techniques, strengths, limits, examples and complementarity.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1nqwprx",
+  "front": "Outline: 'Participant observation gives deeper insight than surveys.'",
+  "back": "Depth and meaning; limits of access, bias and generalisation; survey strengths; choice depends on the question.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "iyxdhl",
+  "front": "Outline: importance of sampling.",
+  "back": "Meaning, need, types, representativeness, errors and an Indian example such as the NSS.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "1d3totp",
+  "front": "Indian example of intensive village study.",
+  "back": "M.N. Srinivas's fieldwork in Rampura, Karnataka.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "answer-writing"
+  ]
+ },
+ {
+  "id": "xtnla4",
+  "front": "Indian example of a study combining fieldwork methods.",
+  "back": "S.C. Dube's Indian Village, a study of Shamirpet near Hyderabad.",
+  "tags": [
+   "sociology",
+   "paper1",
+   "ch3",
+   "answer-writing"
+  ]
+ }
+]
